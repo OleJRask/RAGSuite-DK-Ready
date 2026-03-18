@@ -1,0 +1,23 @@
+# .gitignore til RAGSuite-DK-Ready
+
+# Udeluk store og følsomme data
+laws/
+summaries/
+laws_rag/
+*.db
+*.log
+__pycache__/
+venv/
+.env
+*.pyc
+*.pkl
+*.npy
+*.index
+*.bak
+*.tmp
+.DS_Store
+*.sqlite3
+
+# Tillad eksempler og små testdata
+!laws/README.md
+!summaries/README.md
