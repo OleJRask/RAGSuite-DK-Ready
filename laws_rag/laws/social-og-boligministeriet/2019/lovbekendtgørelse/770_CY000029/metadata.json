@@ -1,0 +1,75 @@
+{
+  "csv_row": {
+    "Rank": "A",
+    "DokumentType": "Lovbekendtgørelse",
+    "Titel": "Bekendtgørelse af lov om bevarelse af ret til ægtefællepension ved separation og skilsmisse",
+    "PopulærTitel": "Ægtefællepensionsloven",
+    "Ressort": "Social- og Boligministeriet",
+    "AdministrerendeMyndighed": "",
+    "JournalNummer": "Social- og Indenrigsmin., j.nr. 2019-2848",
+    "Nummer": "770",
+    "År": "2019",
+    "DokumentId": "CY000029",
+    "ACCN": "A20190077029",
+    "Publiceringsmedie": "Lovtidende A",
+    "UndtagetFraOffentliggørelse": "",
+    "GeografiskDækning": "Fremgår af forskriften",
+    "UnderskriftDato": "20190807",
+    "PubliceretTidspunkt": "20190809",
+    "SidstPubliceretTidspunkt": "20190809",
+    "BekendtgørelsesDato": "20190809",
+    "HistoriskDato": "",
+    "Historisk": "False",
+    "RedaktionelNote": "",
+    "OmtryksNote": "",
+    "AlternativeMedierNote": "",
+    "AnfoerINote": "",
+    "HjemmelVedroerer": "",
+    "SenereAendringer": "LOV nr 469 af 14/05/2025",
+    "ÆndrerI": "",
+    "Tiltræder": "",
+    "EliUrl": "https://retsinformation.dk/eli/lta/2019/770"
+  },
+  "fetched": {
+    "fetched_at_utc": "2026-03-17T11:37:34.725582+00:00",
+    "source_url": "https://retsinformation.dk/eli/lta/2019/770",
+    "original_source_url": "https://retsinformation.dk/eli/lta/2019/770",
+    "candidate_base_urls": [
+      "https://retsinformation.dk/eli/lta/2019/770"
+    ],
+    "pdf_url": "https://retsinformation.dk/eli/lta/2019/770/pdf",
+    "rdfa_url": "https://retsinformation.dk/eli/lta/2019/770.rdfa",
+    "source_domain": "retsinformation.dk",
+    "source_path": "/eli/lta/2019/770",
+    "page_title": "Retsinformation",
+    "html": {
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 265,
+      "bytes": 5324,
+      "sha1": "223c5c8aa51da17231a8d59f74363734eb22537c",
+      "file": "source.html"
+    },
+    "pdf": {
+      "available": true,
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "elapsed_ms": 292,
+      "bytes": 95212,
+      "sha1": "ca86a076a8c05e87105d072ee80001251a1f478e",
+      "file": "source.pdf"
+    },
+    "rdfa": {
+      "status_code": 200,
+      "content_type": "application/json; charset=utf-8",
+      "file": "source.rdfa"
+    },
+    "full_text": {
+      "file": "full_text_da.txt",
+      "chars": 9320,
+      "source": "pdf"
+    }
+  },
+  "language": "da",
+  "source_type": "law"
+}

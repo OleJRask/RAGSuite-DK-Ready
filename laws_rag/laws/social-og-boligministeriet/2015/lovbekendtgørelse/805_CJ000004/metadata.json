@@ -1,0 +1,75 @@
+{
+  "csv_row": {
+    "Rank": "A",
+    "DokumentType": "Lovbekendtgørelse",
+    "Titel": "Bekendtgørelse af lov for Grønland om børns retsstilling",
+    "PopulærTitel": "",
+    "Ressort": "Social- og Boligministeriet",
+    "AdministrerendeMyndighed": "",
+    "JournalNummer": "Social- og Indenrigsmin., j.nr. 2015-1753",
+    "Nummer": "805",
+    "År": "2015",
+    "DokumentId": "CJ000004",
+    "ACCN": "A20150080529",
+    "Publiceringsmedie": "Lovtidende A",
+    "UndtagetFraOffentliggørelse": "",
+    "GeografiskDækning": "Kun Grønland",
+    "UnderskriftDato": "20150630",
+    "PubliceretTidspunkt": "20150702",
+    "SidstPubliceretTidspunkt": "20150702",
+    "BekendtgørelsesDato": "20150702",
+    "HistoriskDato": "",
+    "Historisk": "False",
+    "RedaktionelNote": "",
+    "OmtryksNote": "",
+    "AlternativeMedierNote": "",
+    "AnfoerINote": "",
+    "HjemmelVedroerer": "",
+    "SenereAendringer": "",
+    "ÆndrerI": "",
+    "Tiltræder": "",
+    "EliUrl": "https://retsinformation.dk/eli/lta/2015/805"
+  },
+  "fetched": {
+    "fetched_at_utc": "2026-03-17T11:37:39.929022+00:00",
+    "source_url": "https://retsinformation.dk/eli/lta/2015/805",
+    "original_source_url": "https://retsinformation.dk/eli/lta/2015/805",
+    "candidate_base_urls": [
+      "https://retsinformation.dk/eli/lta/2015/805"
+    ],
+    "pdf_url": "https://retsinformation.dk/eli/lta/2015/805/pdf",
+    "rdfa_url": "https://retsinformation.dk/eli/lta/2015/805.rdfa",
+    "source_domain": "retsinformation.dk",
+    "source_path": "/eli/lta/2015/805",
+    "page_title": "Retsinformation",
+    "html": {
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 238,
+      "bytes": 5254,
+      "sha1": "70df5698d4d36beb270d6f15794633abdb30ee14",
+      "file": "source.html"
+    },
+    "pdf": {
+      "available": true,
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "elapsed_ms": 307,
+      "bytes": 97964,
+      "sha1": "d96c6aa355342c88e1bff8973e3e0f0ac538289e",
+      "file": "source.pdf"
+    },
+    "rdfa": {
+      "status_code": 200,
+      "content_type": "application/json; charset=utf-8",
+      "file": "source.rdfa"
+    },
+    "full_text": {
+      "file": "full_text_da.txt",
+      "chars": 15099,
+      "source": "pdf"
+    }
+  },
+  "language": "da",
+  "source_type": "law"
+}

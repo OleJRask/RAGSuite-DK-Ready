@@ -1,0 +1,75 @@
+{
+  "csv_row": {
+    "Rank": "A",
+    "DokumentType": "Lovbekendtgørelse",
+    "Titel": "Bekendtgørelse af lov om boligsparekontrakter",
+    "PopulærTitel": "Boligsparekontraktloven",
+    "Ressort": "Social- og Boligministeriet",
+    "AdministrerendeMyndighed": "",
+    "JournalNummer": "Socialmin., SPJC j.nr. 610-165",
+    "Nummer": "26",
+    "År": "2005",
+    "DokumentId": "AO002456",
+    "ACCN": "A20050002629",
+    "Publiceringsmedie": "Lovtidende A",
+    "UndtagetFraOffentliggørelse": "",
+    "GeografiskDækning": "Fremgår af forskriften",
+    "UnderskriftDato": "20050112",
+    "PubliceretTidspunkt": "20050121",
+    "SidstPubliceretTidspunkt": "20050121",
+    "BekendtgørelsesDato": "20050121",
+    "HistoriskDato": "",
+    "Historisk": "False",
+    "RedaktionelNote": "",
+    "OmtryksNote": "",
+    "AlternativeMedierNote": "",
+    "AnfoerINote": "",
+    "HjemmelVedroerer": "",
+    "SenereAendringer": "LOV nr 628 af 08/06/2016",
+    "ÆndrerI": "",
+    "Tiltræder": "",
+    "EliUrl": "https://retsinformation.dk/eli/lta/2005/26"
+  },
+  "fetched": {
+    "fetched_at_utc": "2026-03-17T11:38:02.006439+00:00",
+    "source_url": "https://retsinformation.dk/eli/lta/2005/26",
+    "original_source_url": "https://retsinformation.dk/eli/lta/2005/26",
+    "candidate_base_urls": [
+      "https://retsinformation.dk/eli/lta/2005/26"
+    ],
+    "pdf_url": "",
+    "rdfa_url": "https://retsinformation.dk/eli/lta/2005/26.rdfa",
+    "source_domain": "retsinformation.dk",
+    "source_path": "/eli/lta/2005/26",
+    "page_title": "Retsinformation",
+    "html": {
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 282,
+      "bytes": 5256,
+      "sha1": "db1f28298e85a3c41001659569f9efe39315949f",
+      "file": "source.html"
+    },
+    "pdf": {
+      "available": false,
+      "status_code": null,
+      "content_type": "",
+      "elapsed_ms": null,
+      "bytes": 0,
+      "sha1": "",
+      "file": null
+    },
+    "rdfa": {
+      "status_code": 200,
+      "content_type": "application/json; charset=utf-8",
+      "file": "source.rdfa"
+    },
+    "full_text": {
+      "file": "full_text_da.txt",
+      "chars": 5727,
+      "source": "playwright"
+    }
+  },
+  "language": "da",
+  "source_type": "law"
+}

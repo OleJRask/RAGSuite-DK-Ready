@@ -1,0 +1,75 @@
+{
+  "csv_row": {
+    "Rank": "A",
+    "DokumentType": "Lovbekendtgørelse",
+    "Titel": "Bekendtgørelse af lov om leje af almene boliger",
+    "PopulærTitel": "Almenlejeloven",
+    "Ressort": "Social- og Boligministeriet",
+    "AdministrerendeMyndighed": "",
+    "JournalNummer": "Transport- og Boligmin., j.nr. 2019-4575",
+    "Nummer": "928",
+    "År": "2019",
+    "DokumentId": "CZ000018",
+    "ACCN": "A20190092829",
+    "Publiceringsmedie": "Lovtidende A",
+    "UndtagetFraOffentliggørelse": "",
+    "GeografiskDækning": "Fremgår af forskriften",
+    "UnderskriftDato": "20190904",
+    "PubliceretTidspunkt": "20190911",
+    "SidstPubliceretTidspunkt": "20190911",
+    "BekendtgørelsesDato": "20190911",
+    "HistoriskDato": "",
+    "Historisk": "False",
+    "RedaktionelNote": "",
+    "OmtryksNote": "",
+    "AlternativeMedierNote": "",
+    "AnfoerINote": "",
+    "HjemmelVedroerer": "",
+    "SenereAendringer": "LOV nr 498 af 01/05/2019,LOV nr 359 af 04/04/2020,LOV nr 1832 af 08/12/2020,LOV nr 2078 af 21/12/2020,LOV nr 529 af 27/03/2021,LOV nr 1167 af 08/06/2021,LOV nr 2157 af 27/11/2021,LOV nr 344 af 22/03/2022,LOV nr 890 af 21/06/2022,LOV nr 888 af 21/06/2022,LOV nr 482 af 12/05/2023,LOV nr 753 af 13/06/2023,LOV nr 681 af 06/06/2023,LOV nr 1793 af 28/12/2023,LOV nr 681 af 11/06/2024,LOV nr 1641 af 16/12/2025,LOV nr 263 af 11/02/2026",
+    "ÆndrerI": "",
+    "Tiltræder": "",
+    "EliUrl": "https://retsinformation.dk/eli/lta/2019/928"
+  },
+  "fetched": {
+    "fetched_at_utc": "2026-03-17T11:37:27.816612+00:00",
+    "source_url": "https://retsinformation.dk/eli/lta/2019/928",
+    "original_source_url": "https://retsinformation.dk/eli/lta/2019/928",
+    "candidate_base_urls": [
+      "https://retsinformation.dk/eli/lta/2019/928"
+    ],
+    "pdf_url": "https://retsinformation.dk/eli/lta/2019/928/pdf",
+    "rdfa_url": "https://retsinformation.dk/eli/lta/2019/928.rdfa",
+    "source_domain": "retsinformation.dk",
+    "source_path": "/eli/lta/2019/928",
+    "page_title": "Retsinformation",
+    "html": {
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 274,
+      "bytes": 5253,
+      "sha1": "5ddbd0739b6b2f9ff387530d340a383a4d464350",
+      "file": "source.html"
+    },
+    "pdf": {
+      "available": true,
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "elapsed_ms": 321,
+      "bytes": 152849,
+      "sha1": "f41d0bec14de9b61d8a53cdb93009384100b6890",
+      "file": "source.pdf"
+    },
+    "rdfa": {
+      "status_code": 200,
+      "content_type": "application/json; charset=utf-8",
+      "file": "source.rdfa"
+    },
+    "full_text": {
+      "file": "full_text_da.txt",
+      "chars": 104026,
+      "source": "pdf"
+    }
+  },
+  "language": "da",
+  "source_type": "law"
+}

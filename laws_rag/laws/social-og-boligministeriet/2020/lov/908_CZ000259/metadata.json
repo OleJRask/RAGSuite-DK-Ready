@@ -1,0 +1,75 @@
+{
+  "csv_row": {
+    "Rank": "A",
+    "DokumentType": "Lov",
+    "Titel": "Lov om ejerlejligheder",
+    "PopulærTitel": "Ejerlejlighedsloven",
+    "Ressort": "Social- og Boligministeriet",
+    "AdministrerendeMyndighed": "",
+    "JournalNummer": "Transport- og Boligmin., j.nr. 2019-4355",
+    "Nummer": "908",
+    "År": "2020",
+    "DokumentId": "CZ000259",
+    "ACCN": "A20200090830",
+    "Publiceringsmedie": "Lovtidende A",
+    "UndtagetFraOffentliggørelse": "",
+    "GeografiskDækning": "Fremgår af forskriften",
+    "UnderskriftDato": "20200618",
+    "PubliceretTidspunkt": "20200619",
+    "SidstPubliceretTidspunkt": "20200619",
+    "BekendtgørelsesDato": "20200619",
+    "HistoriskDato": "",
+    "Historisk": "False",
+    "RedaktionelNote": "",
+    "OmtryksNote": "",
+    "AlternativeMedierNote": "",
+    "AnfoerINote": "",
+    "HjemmelVedroerer": "",
+    "SenereAendringer": "LOV nr 341 af 22/03/2022,LOV nr 1641 af 16/12/2025",
+    "ÆndrerI": "LBK nr 1713 af 16/12/2010,LBK nr 1231 af 11/10/2018,LBK nr 927 af 04/09/2019",
+    "Tiltræder": "",
+    "EliUrl": "https://retsinformation.dk/eli/lta/2020/908"
+  },
+  "fetched": {
+    "fetched_at_utc": "2026-03-17T11:37:25.632909+00:00",
+    "source_url": "https://retsinformation.dk/eli/lta/2020/908",
+    "original_source_url": "https://retsinformation.dk/eli/lta/2020/908",
+    "candidate_base_urls": [
+      "https://retsinformation.dk/eli/lta/2020/908"
+    ],
+    "pdf_url": "https://retsinformation.dk/eli/lta/2020/908/pdf",
+    "rdfa_url": "https://retsinformation.dk/eli/lta/2020/908.rdfa",
+    "source_domain": "retsinformation.dk",
+    "source_path": "/eli/lta/2020/908",
+    "page_title": "Retsinformation",
+    "html": {
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 297,
+      "bytes": 5228,
+      "sha1": "150610bac174e56a33b33f1f78617bf351c774dd",
+      "file": "source.html"
+    },
+    "pdf": {
+      "available": true,
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "elapsed_ms": 358,
+      "bytes": 179487,
+      "sha1": "c810b9234df78289a2dcbc2d2237e7527d161921",
+      "file": "source.pdf"
+    },
+    "rdfa": {
+      "status_code": 200,
+      "content_type": "application/json; charset=utf-8",
+      "file": "source.rdfa"
+    },
+    "full_text": {
+      "file": "full_text_da.txt",
+      "chars": 31400,
+      "source": "pdf"
+    }
+  },
+  "language": "da",
+  "source_type": "law"
+}

@@ -1,0 +1,75 @@
+{
+  "csv_row": {
+    "Rank": "A",
+    "DokumentType": "Lov",
+    "Titel": "Lov om Ankenævnet for Statens Uddannelsesstøtteordninger",
+    "PopulærTitel": "",
+    "Ressort": "Social- og Boligministeriet",
+    "AdministrerendeMyndighed": "",
+    "JournalNummer": "Ministeriet for Forskning, Innovation og Videregående Uddannelser,\\nStyrelsen for Universiteter og Internationalisering, sagsnr. 12/133754",
+    "Nummer": "269",
+    "År": "2013",
+    "DokumentId": "BR000226",
+    "ACCN": "A20130026930",
+    "Publiceringsmedie": "Lovtidende A",
+    "UndtagetFraOffentliggørelse": "",
+    "GeografiskDækning": "Fremgår af forskriften",
+    "UnderskriftDato": "20130319",
+    "PubliceretTidspunkt": "20130320",
+    "SidstPubliceretTidspunkt": "20130320",
+    "BekendtgørelsesDato": "20130320",
+    "HistoriskDato": "",
+    "Historisk": "False",
+    "RedaktionelNote": "",
+    "OmtryksNote": "",
+    "AlternativeMedierNote": "",
+    "AnfoerINote": "",
+    "HjemmelVedroerer": "",
+    "SenereAendringer": "",
+    "ÆndrerI": "",
+    "Tiltræder": "",
+    "EliUrl": "https://retsinformation.dk/eli/lta/2013/269"
+  },
+  "fetched": {
+    "fetched_at_utc": "2026-03-17T11:37:41.761770+00:00",
+    "source_url": "https://retsinformation.dk/eli/lta/2013/269",
+    "original_source_url": "https://retsinformation.dk/eli/lta/2013/269",
+    "candidate_base_urls": [
+      "https://retsinformation.dk/eli/lta/2013/269"
+    ],
+    "pdf_url": "https://retsinformation.dk/eli/lta/2013/269/pdf",
+    "rdfa_url": "https://retsinformation.dk/eli/lta/2013/269.rdfa",
+    "source_domain": "retsinformation.dk",
+    "source_path": "/eli/lta/2013/269",
+    "page_title": "Retsinformation",
+    "html": {
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 273,
+      "bytes": 5249,
+      "sha1": "cb89b962b967f304e561ee6ee5dde0ac25dd0d98",
+      "file": "source.html"
+    },
+    "pdf": {
+      "available": true,
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "elapsed_ms": 287,
+      "bytes": 111632,
+      "sha1": "290204a0612d662234a13c0796eac44e9331615f",
+      "file": "source.pdf"
+    },
+    "rdfa": {
+      "status_code": 200,
+      "content_type": "application/json; charset=utf-8",
+      "file": "source.rdfa"
+    },
+    "full_text": {
+      "file": "full_text_da.txt",
+      "chars": 5284,
+      "source": "pdf"
+    }
+  },
+  "language": "da",
+  "source_type": "law"
+}

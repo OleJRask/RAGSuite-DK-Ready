@@ -1,0 +1,75 @@
+{
+  "csv_row": {
+    "Rank": "A",
+    "DokumentType": "Lovbekendtgørelse",
+    "Titel": "Bekendtgørelse af lov om byfornyelse og udvikling af byer",
+    "PopulærTitel": "Byfornyelsesloven",
+    "Ressort": "Social- og Boligministeriet",
+    "AdministrerendeMyndighed": "",
+    "JournalNummer": "Indenrigs- og Boligmin., j.nr. 2021-2803",
+    "Nummer": "794",
+    "År": "2021",
+    "DokumentId": "DE000063",
+    "ACCN": "A20210079429",
+    "Publiceringsmedie": "Lovtidende A",
+    "UndtagetFraOffentliggørelse": "",
+    "GeografiskDækning": "Fremgår af forskriften",
+    "UnderskriftDato": "20210427",
+    "PubliceretTidspunkt": "20210505",
+    "SidstPubliceretTidspunkt": "20210505",
+    "BekendtgørelsesDato": "20210505",
+    "HistoriskDato": "",
+    "Historisk": "False",
+    "RedaktionelNote": "",
+    "OmtryksNote": "",
+    "AlternativeMedierNote": "",
+    "AnfoerINote": "",
+    "HjemmelVedroerer": "",
+    "SenereAendringer": "LOV nr 889 af 21/06/2022,LOV nr 679 af 03/06/2023",
+    "ÆndrerI": "",
+    "Tiltræder": "",
+    "EliUrl": "https://retsinformation.dk/eli/lta/2021/794"
+  },
+  "fetched": {
+    "fetched_at_utc": "2026-03-17T11:37:21.210745+00:00",
+    "source_url": "https://retsinformation.dk/eli/lta/2021/794",
+    "original_source_url": "https://retsinformation.dk/eli/lta/2021/794",
+    "candidate_base_urls": [
+      "https://retsinformation.dk/eli/lta/2021/794"
+    ],
+    "pdf_url": "https://retsinformation.dk/eli/lta/2021/794/pdf",
+    "rdfa_url": "https://retsinformation.dk/eli/lta/2021/794.rdfa",
+    "source_domain": "retsinformation.dk",
+    "source_path": "/eli/lta/2021/794",
+    "page_title": "Retsinformation",
+    "html": {
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 267,
+      "bytes": 5265,
+      "sha1": "337ffbdce30bb1da4176330beeb9934fbac3a631",
+      "file": "source.html"
+    },
+    "pdf": {
+      "available": true,
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "elapsed_ms": 341,
+      "bytes": 275511,
+      "sha1": "089ece12e2f226d0a06b4f8dc190ae54891bacdf",
+      "file": "source.pdf"
+    },
+    "rdfa": {
+      "status_code": 200,
+      "content_type": "application/json; charset=utf-8",
+      "file": "source.rdfa"
+    },
+    "full_text": {
+      "file": "full_text_da.txt",
+      "chars": 108832,
+      "source": "pdf"
+    }
+  },
+  "language": "da",
+  "source_type": "law"
+}

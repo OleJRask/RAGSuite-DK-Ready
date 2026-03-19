@@ -1,0 +1,229 @@
+[
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2005/88/dan",
+    "about": "https://retsinformation.dk/eli/lta/2005/88",
+    "property": "eli:is_realized_by"
+  },
+  {
+    "content": "2005-02-02",
+    "datatype": "xsd:date",
+    "about": "https://retsinformation.dk/eli/lta/2005/88",
+    "property": "eli:date_document"
+  },
+  {
+    "content": "2005-02-11",
+    "datatype": "xsd:date",
+    "about": "https://retsinformation.dk/eli/lta/2005/88",
+    "property": "eli:date_publication"
+  },
+  {
+    "content": "88",
+    "datatype": "xsd:string",
+    "about": "https://retsinformation.dk/eli/lta/2005/88",
+    "property": "eli:number"
+  },
+  {
+    "resource": "http://www.retsinformation.dk/eli/resource/authority/type_document#LBKH",
+    "about": "https://retsinformation.dk/eli/lta/2005/88",
+    "property": "eli:type_document"
+  },
+  {
+    "resource": "http://www.retsinformation.dk/eli/resource/authority/passed_by#REG",
+    "about": "https://retsinformation.dk/eli/lta/2005/88",
+    "property": "eli:passed_by"
+  },
+  {
+    "resource": "http://www.retsinformation.dk/eli/resource/authority/relevant_for#INDOC",
+    "about": "https://retsinformation.dk/eli/lta/2005/88",
+    "property": "eli:relevant_for"
+  },
+  {
+    "content": "Social- og Boligministeriet",
+    "datatype": "xsd:string",
+    "about": "https://retsinformation.dk/eli/lta/2005/88",
+    "property": "eli:responsibility_of"
+  },
+  {
+    "resource": "eli:InForce-inForce",
+    "about": "https://retsinformation.dk/eli/lta/2005/88",
+    "property": "eli:in_force"
+  },
+  {
+    "content": "A20050008829",
+    "datatype": "xsd:string",
+    "about": "https://retsinformation.dk/eli/lta/2005/88",
+    "property": "eli:id_local"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2016/628",
+    "about": "https://retsinformation.dk/eli/lta/2005/88",
+    "property": "eli:changed_by"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/1994/282",
+    "about": "https://retsinformation.dk/eli/lta/2005/88",
+    "property": "eli:consolidates"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2002/1092",
+    "about": "https://retsinformation.dk/eli/lta/2005/88",
+    "property": "eli:consolidates"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/1994/342",
+    "about": "https://retsinformation.dk/eli/lta/2005/88",
+    "property": "eli:basis_for"
+  },
+  {
+    "content": "Aksel Meyer",
+    "datatype": "xsd:string",
+    "about": "https://retsinformation.dk/eli/lta/2005/88",
+    "property": "eli:countersigned_by"
+  },
+  {
+    "typeof": "eli:LegalResource",
+    "about": "https://retsinformation.dk/eli/lta/2005/88",
+    "property": "rdf:type"
+  },
+  {
+    "content": "https://retsinformation.dk/{pubMedia}/{year}/{number}",
+    "datatype": "eli:uri_schema",
+    "about": "https://retsinformation.dk/eli/lta/2005/88",
+    "property": "eli:uri_schema"
+  },
+  {
+    "content": "Bekendtgørelse af lov om visse almennyttige boligafdelingers omprioritering m.v.",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2005/88/dan",
+    "property": "eli:title"
+  },
+  {
+    "content": "Omprioriteringsloven",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2005/88/dan",
+    "property": "eli:title_alternative"
+  },
+  {
+    "content": "LBK nr 88 af 02/02/2005",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2005/88/dan",
+    "property": "eli:title_short"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2005/88/dan/xml",
+    "about": "https://retsinformation.dk/eli/lta/2005/88/dan",
+    "property": "eli:is_embodied_by"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2005/88/dan/html",
+    "about": "https://retsinformation.dk/eli/lta/2005/88/dan",
+    "property": "eli:is_embodied_by"
+  },
+  {
+    "resource": "http://publications.europa.eu/resource/authority/language/dan",
+    "about": "https://retsinformation.dk/eli/lta/2005/88/dan",
+    "property": "eli:language"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2005/88",
+    "about": "https://retsinformation.dk/eli/lta/2005/88/dan",
+    "property": "eli:realizes"
+  },
+  {
+    "typeof": "eli:LegalExpression",
+    "about": "https://retsinformation.dk/eli/lta/2005/88/dan",
+    "property": "rdf:type"
+  },
+  {
+    "content": "https://retsinformation.dk/{pubMedia}/{year}/{number}/{language}",
+    "datatype": "eli:uri_schema",
+    "about": "https://retsinformation.dk/eli/lta/2005/88/dan",
+    "property": "eli:uri_schema"
+  },
+  {
+    "typeof": "eli:Format",
+    "about": "https://retsinformation.dk/eli/lta/2005/88/dan/xml",
+    "property": "rdf:type"
+  },
+  {
+    "resource": "http://www.iana.org/assignments/media-types/application/xml",
+    "about": "https://retsinformation.dk/eli/lta/2005/88/dan/xml",
+    "property": "eli:media_type"
+  },
+  {
+    "resource": "http://www.iana.org/assignments/media-types/application/xml",
+    "about": "https://retsinformation.dk/eli/lta/2005/88/dan/xml",
+    "property": "eli:format"
+  },
+  {
+    "content": "Retsinformation",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2005/88/dan/xml",
+    "property": "eli:published_in"
+  },
+  {
+    "content": "Civilstyrelsen",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2005/88/dan/xml",
+    "property": "eli:publisher"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2005/88/dan",
+    "about": "https://retsinformation.dk/eli/lta/2005/88/dan/xml",
+    "property": "eli:embodies"
+  },
+  {
+    "resource": "eli:LegalValue-official",
+    "about": "https://retsinformation.dk/eli/lta/2005/88/dan/xml",
+    "property": "eli:legal_value"
+  },
+  {
+    "content": "https://retsinformation.dk/{pubMedia}/{year}/{number}/{language}/{format}",
+    "datatype": "eli:uri_schema",
+    "about": "https://retsinformation.dk/eli/lta/2005/88/dan/xml",
+    "property": "eli:uri_schema"
+  },
+  {
+    "typeof": "eli:Format",
+    "about": "https://retsinformation.dk/eli/lta/2005/88/dan/html",
+    "property": "rdf:type"
+  },
+  {
+    "resource": "http://www.iana.org/assignments/media-types/text/html",
+    "about": "https://retsinformation.dk/eli/lta/2005/88/dan/html",
+    "property": "eli:media_type"
+  },
+  {
+    "resource": "http://www.iana.org/assignments/media-types/text/html",
+    "about": "https://retsinformation.dk/eli/lta/2005/88/dan/html",
+    "property": "eli:format"
+  },
+  {
+    "content": "Retsinformation",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2005/88/dan/html",
+    "property": "eli:published_in"
+  },
+  {
+    "content": "Civilstyrelsen",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2005/88/dan/html",
+    "property": "eli:publisher"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2005/88/dan",
+    "about": "https://retsinformation.dk/eli/lta/2005/88/dan/html",
+    "property": "eli:embodies"
+  },
+  {
+    "resource": "eli:LegalValue-official",
+    "about": "https://retsinformation.dk/eli/lta/2005/88/dan/html",
+    "property": "eli:legal_value"
+  },
+  {
+    "content": "https://retsinformation.dk/{pubMedia}/{year}/{number}/{language}/{format}",
+    "datatype": "eli:uri_schema",
+    "about": "https://retsinformation.dk/eli/lta/2005/88/dan/html",
+    "property": "eli:uri_schema"
+  }
+]

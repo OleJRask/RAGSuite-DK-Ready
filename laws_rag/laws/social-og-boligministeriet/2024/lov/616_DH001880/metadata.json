@@ -1,0 +1,75 @@
+{
+  "csv_row": {
+    "Rank": "A",
+    "DokumentType": "Lov",
+    "Titel": "Lov om socialt frikort",
+    "PopulærTitel": "Socialfrikortsloven",
+    "Ressort": "Social- og Boligministeriet",
+    "AdministrerendeMyndighed": "",
+    "JournalNummer": "Social-, Bolig- og Ældremin., j.nr. 2023-2415",
+    "Nummer": "616",
+    "År": "2024",
+    "DokumentId": "DH001880",
+    "ACCN": "A20240061630",
+    "Publiceringsmedie": "Lovtidende A",
+    "UndtagetFraOffentliggørelse": "",
+    "GeografiskDækning": "Fremgår af forskriften",
+    "UnderskriftDato": "20240611",
+    "PubliceretTidspunkt": "20240612",
+    "SidstPubliceretTidspunkt": "20241109",
+    "BekendtgørelsesDato": "20240612",
+    "HistoriskDato": "",
+    "Historisk": "False",
+    "RedaktionelNote": "",
+    "OmtryksNote": "",
+    "AlternativeMedierNote": "",
+    "AnfoerINote": "",
+    "HjemmelVedroerer": "",
+    "SenereAendringer": "LOV nr 469 af 14/05/2025",
+    "ÆndrerI": "LBK nr 42 af 13/01/2023",
+    "Tiltræder": "",
+    "EliUrl": "https://retsinformation.dk/eli/lta/2024/616"
+  },
+  "fetched": {
+    "fetched_at_utc": "2026-03-17T11:37:10.107568+00:00",
+    "source_url": "https://retsinformation.dk/eli/lta/2024/616",
+    "original_source_url": "https://retsinformation.dk/eli/lta/2024/616",
+    "candidate_base_urls": [
+      "https://retsinformation.dk/eli/lta/2024/616"
+    ],
+    "pdf_url": "https://retsinformation.dk/eli/lta/2024/616/pdf",
+    "rdfa_url": "https://retsinformation.dk/eli/lta/2024/616.rdfa",
+    "source_domain": "retsinformation.dk",
+    "source_path": "/eli/lta/2024/616",
+    "page_title": "Retsinformation",
+    "html": {
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 249,
+      "bytes": 5227,
+      "sha1": "9f188c5c48219f669538f5df588322828e1fce15",
+      "file": "source.html"
+    },
+    "pdf": {
+      "available": true,
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "elapsed_ms": 328,
+      "bytes": 155226,
+      "sha1": "124e206f5c0727159ff66a45474c4d15b7c0b9dd",
+      "file": "source.pdf"
+    },
+    "rdfa": {
+      "status_code": 200,
+      "content_type": "application/json; charset=utf-8",
+      "file": "source.rdfa"
+    },
+    "full_text": {
+      "file": "full_text_da.txt",
+      "chars": 8345,
+      "source": "pdf"
+    }
+  },
+  "language": "da",
+  "source_type": "law"
+}

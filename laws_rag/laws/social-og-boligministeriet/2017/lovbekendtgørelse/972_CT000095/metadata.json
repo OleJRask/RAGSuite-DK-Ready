@@ -1,0 +1,75 @@
+{
+  "csv_row": {
+    "Rank": "A",
+    "DokumentType": "Lovbekendtgørelse",
+    "Titel": "Bekendtgørelse af lov om tilbageholdelse af stofmisbrugere i behandling",
+    "PopulærTitel": "Tilbageholdelsesloven",
+    "Ressort": "Social- og Boligministeriet",
+    "AdministrerendeMyndighed": "",
+    "JournalNummer": "Børne- og Socialmin., j.nr. 2016-7704",
+    "Nummer": "972",
+    "År": "2017",
+    "DokumentId": "CT000095",
+    "ACCN": "A20170097229",
+    "Publiceringsmedie": "Lovtidende A",
+    "UndtagetFraOffentliggørelse": "",
+    "GeografiskDækning": "Fremgår af forskriften",
+    "UnderskriftDato": "20170808",
+    "PubliceretTidspunkt": "20170810",
+    "SidstPubliceretTidspunkt": "20221231",
+    "BekendtgørelsesDato": "20170810",
+    "HistoriskDato": "",
+    "Historisk": "False",
+    "RedaktionelNote": "",
+    "OmtryksNote": "",
+    "AlternativeMedierNote": "",
+    "AnfoerINote": "",
+    "HjemmelVedroerer": "",
+    "SenereAendringer": "LOV nr 469 af 14/05/2025",
+    "ÆndrerI": "",
+    "Tiltræder": "",
+    "EliUrl": "https://retsinformation.dk/eli/lta/2017/972"
+  },
+  "fetched": {
+    "fetched_at_utc": "2026-03-17T11:37:36.623222+00:00",
+    "source_url": "https://retsinformation.dk/eli/lta/2017/972",
+    "original_source_url": "https://retsinformation.dk/eli/lta/2017/972",
+    "candidate_base_urls": [
+      "https://retsinformation.dk/eli/lta/2017/972"
+    ],
+    "pdf_url": "https://retsinformation.dk/eli/lta/2017/972/pdf",
+    "rdfa_url": "https://retsinformation.dk/eli/lta/2017/972.rdfa",
+    "source_domain": "retsinformation.dk",
+    "source_path": "/eli/lta/2017/972",
+    "page_title": "Retsinformation",
+    "html": {
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 260,
+      "bytes": 5283,
+      "sha1": "7fd0cba52112e64997ce714761bfce6d9057f598",
+      "file": "source.html"
+    },
+    "pdf": {
+      "available": true,
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "elapsed_ms": 325,
+      "bytes": 77212,
+      "sha1": "22cdbebd03bdd3c2e2bdd7922240d5b4f4e9dc90",
+      "file": "source.pdf"
+    },
+    "rdfa": {
+      "status_code": 200,
+      "content_type": "application/json; charset=utf-8",
+      "file": "source.rdfa"
+    },
+    "full_text": {
+      "file": "full_text_da.txt",
+      "chars": 5964,
+      "source": "pdf"
+    }
+  },
+  "language": "da",
+  "source_type": "law"
+}

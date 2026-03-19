@@ -1,0 +1,276 @@
+[
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2017/275/dan",
+    "about": "https://retsinformation.dk/eli/lta/2017/275",
+    "property": "eli:is_realized_by"
+  },
+  {
+    "content": "2017-03-27",
+    "datatype": "xsd:date",
+    "about": "https://retsinformation.dk/eli/lta/2017/275",
+    "property": "eli:date_document"
+  },
+  {
+    "content": "2017-03-28",
+    "datatype": "xsd:date",
+    "about": "https://retsinformation.dk/eli/lta/2017/275",
+    "property": "eli:date_publication"
+  },
+  {
+    "content": "275",
+    "datatype": "xsd:string",
+    "about": "https://retsinformation.dk/eli/lta/2017/275",
+    "property": "eli:number"
+  },
+  {
+    "resource": "http://www.retsinformation.dk/eli/resource/authority/type_document#LOVH",
+    "about": "https://retsinformation.dk/eli/lta/2017/275",
+    "property": "eli:type_document"
+  },
+  {
+    "resource": "http://www.retsinformation.dk/eli/resource/authority/passed_by#REG",
+    "about": "https://retsinformation.dk/eli/lta/2017/275",
+    "property": "eli:passed_by"
+  },
+  {
+    "resource": "http://www.retsinformation.dk/eli/resource/authority/relevant_for#INDOC",
+    "about": "https://retsinformation.dk/eli/lta/2017/275",
+    "property": "eli:relevant_for"
+  },
+  {
+    "content": "Social- og Boligministeriet",
+    "datatype": "xsd:string",
+    "about": "https://retsinformation.dk/eli/lta/2017/275",
+    "property": "eli:responsibility_of"
+  },
+  {
+    "resource": "eli:InForce-inForce",
+    "about": "https://retsinformation.dk/eli/lta/2017/275",
+    "property": "eli:in_force"
+  },
+  {
+    "content": "A20170027530",
+    "datatype": "xsd:string",
+    "about": "https://retsinformation.dk/eli/lta/2017/275",
+    "property": "eli:id_local"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2018/1711",
+    "about": "https://retsinformation.dk/eli/lta/2017/275",
+    "property": "eli:changed_by"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2025/469",
+    "about": "https://retsinformation.dk/eli/lta/2017/275",
+    "property": "eli:changed_by"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2025/1128",
+    "about": "https://retsinformation.dk/eli/lta/2017/275",
+    "property": "eli:commenced_by"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2025/1133",
+    "about": "https://retsinformation.dk/eli/lta/2017/275",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2025/1128",
+    "about": "https://retsinformation.dk/eli/lta/2017/275",
+    "property": "eli:basis_for"
+  },
+  {
+    "content": "Mai Mercado",
+    "datatype": "xsd:string",
+    "about": "https://retsinformation.dk/eli/lta/2017/275",
+    "property": "eli:countersigned_by"
+  },
+  {
+    "typeof": "eli:LegalResource",
+    "about": "https://retsinformation.dk/eli/lta/2017/275",
+    "property": "rdf:type"
+  },
+  {
+    "content": "https://retsinformation.dk/{pubMedia}/{year}/{number}",
+    "datatype": "eli:uri_schema",
+    "about": "https://retsinformation.dk/eli/lta/2017/275",
+    "property": "eli:uri_schema"
+  },
+  {
+    "content": "Lov om Haagerkonventionen af 2007",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2017/275/dan",
+    "property": "eli:title"
+  },
+  {
+    "content": "LOV nr 275 af 27/03/2017",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2017/275/dan",
+    "property": "eli:title_short"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2017/275/dan/xml",
+    "about": "https://retsinformation.dk/eli/lta/2017/275/dan",
+    "property": "eli:is_embodied_by"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2017/275/dan/html",
+    "about": "https://retsinformation.dk/eli/lta/2017/275/dan",
+    "property": "eli:is_embodied_by"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2017/275/dan/pdf",
+    "about": "https://retsinformation.dk/eli/lta/2017/275/dan",
+    "property": "eli:is_embodied_by"
+  },
+  {
+    "resource": "http://publications.europa.eu/resource/authority/language/dan",
+    "about": "https://retsinformation.dk/eli/lta/2017/275/dan",
+    "property": "eli:language"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2017/275",
+    "about": "https://retsinformation.dk/eli/lta/2017/275/dan",
+    "property": "eli:realizes"
+  },
+  {
+    "typeof": "eli:LegalExpression",
+    "about": "https://retsinformation.dk/eli/lta/2017/275/dan",
+    "property": "rdf:type"
+  },
+  {
+    "content": "https://retsinformation.dk/{pubMedia}/{year}/{number}/{language}",
+    "datatype": "eli:uri_schema",
+    "about": "https://retsinformation.dk/eli/lta/2017/275/dan",
+    "property": "eli:uri_schema"
+  },
+  {
+    "typeof": "eli:Format",
+    "about": "https://retsinformation.dk/eli/lta/2017/275/dan/xml",
+    "property": "rdf:type"
+  },
+  {
+    "resource": "http://www.iana.org/assignments/media-types/application/xml",
+    "about": "https://retsinformation.dk/eli/lta/2017/275/dan/xml",
+    "property": "eli:media_type"
+  },
+  {
+    "resource": "http://www.iana.org/assignments/media-types/application/xml",
+    "about": "https://retsinformation.dk/eli/lta/2017/275/dan/xml",
+    "property": "eli:format"
+  },
+  {
+    "content": "Retsinformation",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2017/275/dan/xml",
+    "property": "eli:published_in"
+  },
+  {
+    "content": "Civilstyrelsen",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2017/275/dan/xml",
+    "property": "eli:publisher"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2017/275/dan",
+    "about": "https://retsinformation.dk/eli/lta/2017/275/dan/xml",
+    "property": "eli:embodies"
+  },
+  {
+    "resource": "eli:LegalValue-official",
+    "about": "https://retsinformation.dk/eli/lta/2017/275/dan/xml",
+    "property": "eli:legal_value"
+  },
+  {
+    "content": "https://retsinformation.dk/{pubMedia}/{year}/{number}/{language}/{format}",
+    "datatype": "eli:uri_schema",
+    "about": "https://retsinformation.dk/eli/lta/2017/275/dan/xml",
+    "property": "eli:uri_schema"
+  },
+  {
+    "typeof": "eli:Format",
+    "about": "https://retsinformation.dk/eli/lta/2017/275/dan/html",
+    "property": "rdf:type"
+  },
+  {
+    "resource": "http://www.iana.org/assignments/media-types/text/html",
+    "about": "https://retsinformation.dk/eli/lta/2017/275/dan/html",
+    "property": "eli:media_type"
+  },
+  {
+    "resource": "http://www.iana.org/assignments/media-types/text/html",
+    "about": "https://retsinformation.dk/eli/lta/2017/275/dan/html",
+    "property": "eli:format"
+  },
+  {
+    "content": "Retsinformation",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2017/275/dan/html",
+    "property": "eli:published_in"
+  },
+  {
+    "content": "Civilstyrelsen",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2017/275/dan/html",
+    "property": "eli:publisher"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2017/275/dan",
+    "about": "https://retsinformation.dk/eli/lta/2017/275/dan/html",
+    "property": "eli:embodies"
+  },
+  {
+    "resource": "eli:LegalValue-official",
+    "about": "https://retsinformation.dk/eli/lta/2017/275/dan/html",
+    "property": "eli:legal_value"
+  },
+  {
+    "content": "https://retsinformation.dk/{pubMedia}/{year}/{number}/{language}/{format}",
+    "datatype": "eli:uri_schema",
+    "about": "https://retsinformation.dk/eli/lta/2017/275/dan/html",
+    "property": "eli:uri_schema"
+  },
+  {
+    "typeof": "eli:Format",
+    "about": "https://retsinformation.dk/eli/lta/2017/275/dan/pdf",
+    "property": "rdf:type"
+  },
+  {
+    "resource": "http://www.iana.org/assignments/media-types/application/pdf",
+    "about": "https://retsinformation.dk/eli/lta/2017/275/dan/pdf",
+    "property": "eli:media_type"
+  },
+  {
+    "resource": "http://www.iana.org/assignments/media-types/application/pdf;type=signed",
+    "about": "https://retsinformation.dk/eli/lta/2017/275/dan/pdf",
+    "property": "eli:format"
+  },
+  {
+    "content": "Retsinformation",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2017/275/dan/pdf",
+    "property": "eli:published_in"
+  },
+  {
+    "content": "Civilstyrelsen",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2017/275/dan/pdf",
+    "property": "eli:publisher"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2017/275/dan",
+    "about": "https://retsinformation.dk/eli/lta/2017/275/dan/pdf",
+    "property": "eli:embodies"
+  },
+  {
+    "resource": "eli:LegalValue-definitive",
+    "about": "https://retsinformation.dk/eli/lta/2017/275/dan/pdf",
+    "property": "eli:legal_value"
+  },
+  {
+    "content": "https://retsinformation.dk/{pubMedia}/{year}/{number}/{language}/{format}",
+    "datatype": "eli:uri_schema",
+    "about": "https://retsinformation.dk/eli/lta/2017/275/dan/pdf",
+    "property": "eli:uri_schema"
+  }
+]

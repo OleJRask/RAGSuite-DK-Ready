@@ -1,0 +1,272 @@
+[
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2024/616/dan",
+    "about": "https://retsinformation.dk/eli/lta/2024/616",
+    "property": "eli:is_realized_by"
+  },
+  {
+    "content": "2024-06-11",
+    "datatype": "xsd:date",
+    "about": "https://retsinformation.dk/eli/lta/2024/616",
+    "property": "eli:date_document"
+  },
+  {
+    "content": "2024-06-12",
+    "datatype": "xsd:date",
+    "about": "https://retsinformation.dk/eli/lta/2024/616",
+    "property": "eli:date_publication"
+  },
+  {
+    "content": "616",
+    "datatype": "xsd:string",
+    "about": "https://retsinformation.dk/eli/lta/2024/616",
+    "property": "eli:number"
+  },
+  {
+    "resource": "http://www.retsinformation.dk/eli/resource/authority/type_document#LOVH",
+    "about": "https://retsinformation.dk/eli/lta/2024/616",
+    "property": "eli:type_document"
+  },
+  {
+    "resource": "http://www.retsinformation.dk/eli/resource/authority/passed_by#REG",
+    "about": "https://retsinformation.dk/eli/lta/2024/616",
+    "property": "eli:passed_by"
+  },
+  {
+    "resource": "http://www.retsinformation.dk/eli/resource/authority/relevant_for#INDOC",
+    "about": "https://retsinformation.dk/eli/lta/2024/616",
+    "property": "eli:relevant_for"
+  },
+  {
+    "content": "Social- og Boligministeriet",
+    "datatype": "xsd:string",
+    "about": "https://retsinformation.dk/eli/lta/2024/616",
+    "property": "eli:responsibility_of"
+  },
+  {
+    "resource": "eli:InForce-inForce",
+    "about": "https://retsinformation.dk/eli/lta/2024/616",
+    "property": "eli:in_force"
+  },
+  {
+    "content": "A20240061630",
+    "datatype": "xsd:string",
+    "about": "https://retsinformation.dk/eli/lta/2024/616",
+    "property": "eli:id_local"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2023/42",
+    "about": "https://retsinformation.dk/eli/lta/2024/616",
+    "property": "eli:changes"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2025/469",
+    "about": "https://retsinformation.dk/eli/lta/2024/616",
+    "property": "eli:changed_by"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2025/1500",
+    "about": "https://retsinformation.dk/eli/lta/2024/616",
+    "property": "eli:consolidated_by"
+  },
+  {
+    "content": "Pernille Rosenkrantz-Theil",
+    "datatype": "xsd:string",
+    "about": "https://retsinformation.dk/eli/lta/2024/616",
+    "property": "eli:countersigned_by"
+  },
+  {
+    "typeof": "eli:LegalResource",
+    "about": "https://retsinformation.dk/eli/lta/2024/616",
+    "property": "rdf:type"
+  },
+  {
+    "content": "https://retsinformation.dk/{pubMedia}/{year}/{number}",
+    "datatype": "eli:uri_schema",
+    "about": "https://retsinformation.dk/eli/lta/2024/616",
+    "property": "eli:uri_schema"
+  },
+  {
+    "content": "Lov om socialt frikort",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2024/616/dan",
+    "property": "eli:title"
+  },
+  {
+    "content": "Socialfrikortsloven",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2024/616/dan",
+    "property": "eli:title_alternative"
+  },
+  {
+    "content": "LOV nr 616 af 11/06/2024",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2024/616/dan",
+    "property": "eli:title_short"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2024/616/dan/xml",
+    "about": "https://retsinformation.dk/eli/lta/2024/616/dan",
+    "property": "eli:is_embodied_by"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2024/616/dan/html",
+    "about": "https://retsinformation.dk/eli/lta/2024/616/dan",
+    "property": "eli:is_embodied_by"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2024/616/dan/pdf",
+    "about": "https://retsinformation.dk/eli/lta/2024/616/dan",
+    "property": "eli:is_embodied_by"
+  },
+  {
+    "resource": "http://publications.europa.eu/resource/authority/language/dan",
+    "about": "https://retsinformation.dk/eli/lta/2024/616/dan",
+    "property": "eli:language"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2024/616",
+    "about": "https://retsinformation.dk/eli/lta/2024/616/dan",
+    "property": "eli:realizes"
+  },
+  {
+    "typeof": "eli:LegalExpression",
+    "about": "https://retsinformation.dk/eli/lta/2024/616/dan",
+    "property": "rdf:type"
+  },
+  {
+    "content": "https://retsinformation.dk/{pubMedia}/{year}/{number}/{language}",
+    "datatype": "eli:uri_schema",
+    "about": "https://retsinformation.dk/eli/lta/2024/616/dan",
+    "property": "eli:uri_schema"
+  },
+  {
+    "typeof": "eli:Format",
+    "about": "https://retsinformation.dk/eli/lta/2024/616/dan/xml",
+    "property": "rdf:type"
+  },
+  {
+    "resource": "http://www.iana.org/assignments/media-types/application/xml",
+    "about": "https://retsinformation.dk/eli/lta/2024/616/dan/xml",
+    "property": "eli:media_type"
+  },
+  {
+    "resource": "http://www.iana.org/assignments/media-types/application/xml",
+    "about": "https://retsinformation.dk/eli/lta/2024/616/dan/xml",
+    "property": "eli:format"
+  },
+  {
+    "content": "Retsinformation",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2024/616/dan/xml",
+    "property": "eli:published_in"
+  },
+  {
+    "content": "Civilstyrelsen",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2024/616/dan/xml",
+    "property": "eli:publisher"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2024/616/dan",
+    "about": "https://retsinformation.dk/eli/lta/2024/616/dan/xml",
+    "property": "eli:embodies"
+  },
+  {
+    "resource": "eli:LegalValue-official",
+    "about": "https://retsinformation.dk/eli/lta/2024/616/dan/xml",
+    "property": "eli:legal_value"
+  },
+  {
+    "content": "https://retsinformation.dk/{pubMedia}/{year}/{number}/{language}/{format}",
+    "datatype": "eli:uri_schema",
+    "about": "https://retsinformation.dk/eli/lta/2024/616/dan/xml",
+    "property": "eli:uri_schema"
+  },
+  {
+    "typeof": "eli:Format",
+    "about": "https://retsinformation.dk/eli/lta/2024/616/dan/html",
+    "property": "rdf:type"
+  },
+  {
+    "resource": "http://www.iana.org/assignments/media-types/text/html",
+    "about": "https://retsinformation.dk/eli/lta/2024/616/dan/html",
+    "property": "eli:media_type"
+  },
+  {
+    "resource": "http://www.iana.org/assignments/media-types/text/html",
+    "about": "https://retsinformation.dk/eli/lta/2024/616/dan/html",
+    "property": "eli:format"
+  },
+  {
+    "content": "Retsinformation",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2024/616/dan/html",
+    "property": "eli:published_in"
+  },
+  {
+    "content": "Civilstyrelsen",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2024/616/dan/html",
+    "property": "eli:publisher"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2024/616/dan",
+    "about": "https://retsinformation.dk/eli/lta/2024/616/dan/html",
+    "property": "eli:embodies"
+  },
+  {
+    "resource": "eli:LegalValue-official",
+    "about": "https://retsinformation.dk/eli/lta/2024/616/dan/html",
+    "property": "eli:legal_value"
+  },
+  {
+    "content": "https://retsinformation.dk/{pubMedia}/{year}/{number}/{language}/{format}",
+    "datatype": "eli:uri_schema",
+    "about": "https://retsinformation.dk/eli/lta/2024/616/dan/html",
+    "property": "eli:uri_schema"
+  },
+  {
+    "typeof": "eli:Format",
+    "about": "https://retsinformation.dk/eli/lta/2024/616/dan/pdf",
+    "property": "rdf:type"
+  },
+  {
+    "resource": "http://www.iana.org/assignments/media-types/application/pdf",
+    "about": "https://retsinformation.dk/eli/lta/2024/616/dan/pdf",
+    "property": "eli:media_type"
+  },
+  {
+    "resource": "http://www.iana.org/assignments/media-types/application/pdf;type=signed",
+    "about": "https://retsinformation.dk/eli/lta/2024/616/dan/pdf",
+    "property": "eli:format"
+  },
+  {
+    "content": "Retsinformation",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2024/616/dan/pdf",
+    "property": "eli:published_in"
+  },
+  {
+    "content": "Civilstyrelsen",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2024/616/dan/pdf",
+    "property": "eli:publisher"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2024/616/dan",
+    "about": "https://retsinformation.dk/eli/lta/2024/616/dan/pdf",
+    "property": "eli:embodies"
+  },
+  {
+    "resource": "eli:LegalValue-definitive",
+    "about": "https://retsinformation.dk/eli/lta/2024/616/dan/pdf",
+    "property": "eli:legal_value"
+  },
+  {
+    "content": "https://retsinformation.dk/{pubMedia}/{year}/{number}/{language}/{format}",
+    "datatype": "eli:uri_schema",
+    "about": "https://retsinformation.dk/eli/lta/2024/616/dan/pdf",
+    "property": "eli:uri_schema"
+  }
+]

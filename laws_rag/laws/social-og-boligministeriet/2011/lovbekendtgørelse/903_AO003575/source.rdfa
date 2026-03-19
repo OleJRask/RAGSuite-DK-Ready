@@ -1,0 +1,427 @@
+[
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2011/903/dan",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:is_realized_by"
+  },
+  {
+    "content": "2011-08-18",
+    "datatype": "xsd:date",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:date_document"
+  },
+  {
+    "content": "2011-08-20",
+    "datatype": "xsd:date",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:date_publication"
+  },
+  {
+    "content": "903",
+    "datatype": "xsd:string",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:number"
+  },
+  {
+    "resource": "http://www.retsinformation.dk/eli/resource/authority/type_document#LBKH",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:type_document"
+  },
+  {
+    "resource": "http://www.retsinformation.dk/eli/resource/authority/passed_by#REG",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:passed_by"
+  },
+  {
+    "resource": "http://www.retsinformation.dk/eli/resource/authority/relevant_for#INDOC",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:relevant_for"
+  },
+  {
+    "content": "Social- og Boligministeriet",
+    "datatype": "xsd:string",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:responsibility_of"
+  },
+  {
+    "resource": "eli:InForce-inForce",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:in_force"
+  },
+  {
+    "content": "A20110090329",
+    "datatype": "xsd:string",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:id_local"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2013/273",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:changed_by"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2014/402",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:changed_by"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2016/628",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:changed_by"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2008/982",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:consolidates"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2008/1336",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:consolidates"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/1999/918",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2000/1075",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/1993/340",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/1991/666",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/mt/2000/178",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2003/20315",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/mt/1982/64",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/mt/2010/93",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/mt/2012/88",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2013/9579",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2014/9835",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2018/9096",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2018/982",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2019/10172",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2020/9181",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2020/361",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2020/876",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2021/9031",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2020/1847",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2020/2118",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2021/301",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2020/10094",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/mt/1991/121",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/1991/500",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2021/2535",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2022/9341",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2022/945",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2023/519",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2023/9766",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:basis_for"
+  },
+  {
+    "content": "Dorte Bech Vizard",
+    "datatype": "xsd:string",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:countersigned_by"
+  },
+  {
+    "typeof": "eli:LegalResource",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "rdf:type"
+  },
+  {
+    "content": "https://retsinformation.dk/{pubMedia}/{year}/{number}",
+    "datatype": "eli:uri_schema",
+    "about": "https://retsinformation.dk/eli/lta/2011/903",
+    "property": "eli:uri_schema"
+  },
+  {
+    "content": "Bekendtgørelse af lov om boligbyggeri",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2011/903/dan",
+    "property": "eli:title"
+  },
+  {
+    "content": "Boligbyggeriloven",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2011/903/dan",
+    "property": "eli:title_alternative"
+  },
+  {
+    "content": "LBK nr 903 af 18/08/2011",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2011/903/dan",
+    "property": "eli:title_short"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2011/903/dan/xml",
+    "about": "https://retsinformation.dk/eli/lta/2011/903/dan",
+    "property": "eli:is_embodied_by"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2011/903/dan/html",
+    "about": "https://retsinformation.dk/eli/lta/2011/903/dan",
+    "property": "eli:is_embodied_by"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2011/903/dan/pdf",
+    "about": "https://retsinformation.dk/eli/lta/2011/903/dan",
+    "property": "eli:is_embodied_by"
+  },
+  {
+    "resource": "http://publications.europa.eu/resource/authority/language/dan",
+    "about": "https://retsinformation.dk/eli/lta/2011/903/dan",
+    "property": "eli:language"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2011/903",
+    "about": "https://retsinformation.dk/eli/lta/2011/903/dan",
+    "property": "eli:realizes"
+  },
+  {
+    "typeof": "eli:LegalExpression",
+    "about": "https://retsinformation.dk/eli/lta/2011/903/dan",
+    "property": "rdf:type"
+  },
+  {
+    "content": "https://retsinformation.dk/{pubMedia}/{year}/{number}/{language}",
+    "datatype": "eli:uri_schema",
+    "about": "https://retsinformation.dk/eli/lta/2011/903/dan",
+    "property": "eli:uri_schema"
+  },
+  {
+    "typeof": "eli:Format",
+    "about": "https://retsinformation.dk/eli/lta/2011/903/dan/xml",
+    "property": "rdf:type"
+  },
+  {
+    "resource": "http://www.iana.org/assignments/media-types/application/xml",
+    "about": "https://retsinformation.dk/eli/lta/2011/903/dan/xml",
+    "property": "eli:media_type"
+  },
+  {
+    "resource": "http://www.iana.org/assignments/media-types/application/xml",
+    "about": "https://retsinformation.dk/eli/lta/2011/903/dan/xml",
+    "property": "eli:format"
+  },
+  {
+    "content": "Retsinformation",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2011/903/dan/xml",
+    "property": "eli:published_in"
+  },
+  {
+    "content": "Civilstyrelsen",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2011/903/dan/xml",
+    "property": "eli:publisher"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2011/903/dan",
+    "about": "https://retsinformation.dk/eli/lta/2011/903/dan/xml",
+    "property": "eli:embodies"
+  },
+  {
+    "resource": "eli:LegalValue-official",
+    "about": "https://retsinformation.dk/eli/lta/2011/903/dan/xml",
+    "property": "eli:legal_value"
+  },
+  {
+    "content": "https://retsinformation.dk/{pubMedia}/{year}/{number}/{language}/{format}",
+    "datatype": "eli:uri_schema",
+    "about": "https://retsinformation.dk/eli/lta/2011/903/dan/xml",
+    "property": "eli:uri_schema"
+  },
+  {
+    "typeof": "eli:Format",
+    "about": "https://retsinformation.dk/eli/lta/2011/903/dan/html",
+    "property": "rdf:type"
+  },
+  {
+    "resource": "http://www.iana.org/assignments/media-types/text/html",
+    "about": "https://retsinformation.dk/eli/lta/2011/903/dan/html",
+    "property": "eli:media_type"
+  },
+  {
+    "resource": "http://www.iana.org/assignments/media-types/text/html",
+    "about": "https://retsinformation.dk/eli/lta/2011/903/dan/html",
+    "property": "eli:format"
+  },
+  {
+    "content": "Retsinformation",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2011/903/dan/html",
+    "property": "eli:published_in"
+  },
+  {
+    "content": "Civilstyrelsen",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2011/903/dan/html",
+    "property": "eli:publisher"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2011/903/dan",
+    "about": "https://retsinformation.dk/eli/lta/2011/903/dan/html",
+    "property": "eli:embodies"
+  },
+  {
+    "resource": "eli:LegalValue-official",
+    "about": "https://retsinformation.dk/eli/lta/2011/903/dan/html",
+    "property": "eli:legal_value"
+  },
+  {
+    "content": "https://retsinformation.dk/{pubMedia}/{year}/{number}/{language}/{format}",
+    "datatype": "eli:uri_schema",
+    "about": "https://retsinformation.dk/eli/lta/2011/903/dan/html",
+    "property": "eli:uri_schema"
+  },
+  {
+    "typeof": "eli:Format",
+    "about": "https://retsinformation.dk/eli/lta/2011/903/dan/pdf",
+    "property": "rdf:type"
+  },
+  {
+    "resource": "http://www.iana.org/assignments/media-types/application/pdf",
+    "about": "https://retsinformation.dk/eli/lta/2011/903/dan/pdf",
+    "property": "eli:media_type"
+  },
+  {
+    "resource": "http://www.iana.org/assignments/media-types/application/pdf;type=signed",
+    "about": "https://retsinformation.dk/eli/lta/2011/903/dan/pdf",
+    "property": "eli:format"
+  },
+  {
+    "content": "Retsinformation",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2011/903/dan/pdf",
+    "property": "eli:published_in"
+  },
+  {
+    "content": "Civilstyrelsen",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2011/903/dan/pdf",
+    "property": "eli:publisher"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2011/903/dan",
+    "about": "https://retsinformation.dk/eli/lta/2011/903/dan/pdf",
+    "property": "eli:embodies"
+  },
+  {
+    "resource": "eli:LegalValue-definitive",
+    "about": "https://retsinformation.dk/eli/lta/2011/903/dan/pdf",
+    "property": "eli:legal_value"
+  },
+  {
+    "content": "https://retsinformation.dk/{pubMedia}/{year}/{number}/{language}/{format}",
+    "datatype": "eli:uri_schema",
+    "about": "https://retsinformation.dk/eli/lta/2011/903/dan/pdf",
+    "property": "eli:uri_schema"
+  }
+]

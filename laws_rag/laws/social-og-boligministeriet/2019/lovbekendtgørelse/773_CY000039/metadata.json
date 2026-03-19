@@ -1,0 +1,75 @@
+{
+  "csv_row": {
+    "Rank": "A",
+    "DokumentType": "Lovbekendtgørelse",
+    "Titel": "Bekendtgørelse af lov om børns forsørgelse",
+    "PopulærTitel": "Børnebidragsloven",
+    "Ressort": "Social- og Boligministeriet",
+    "AdministrerendeMyndighed": "",
+    "JournalNummer": "Social- og Indenrigsmin., j.nr. 2019-2848",
+    "Nummer": "773",
+    "År": "2019",
+    "DokumentId": "CY000039",
+    "ACCN": "A20190077329",
+    "Publiceringsmedie": "Lovtidende A",
+    "UndtagetFraOffentliggørelse": "",
+    "GeografiskDækning": "Fremgår af forskriften",
+    "UnderskriftDato": "20190807",
+    "PubliceretTidspunkt": "20190809",
+    "SidstPubliceretTidspunkt": "20190809",
+    "BekendtgørelsesDato": "20190809",
+    "HistoriskDato": "",
+    "Historisk": "False",
+    "RedaktionelNote": "",
+    "OmtryksNote": "",
+    "AlternativeMedierNote": "",
+    "AnfoerINote": "",
+    "HjemmelVedroerer": "",
+    "SenereAendringer": "LOV nr 227 af 15/02/2022,LOV nr 469 af 14/05/2025",
+    "ÆndrerI": "",
+    "Tiltræder": "",
+    "EliUrl": "https://retsinformation.dk/eli/lta/2019/773"
+  },
+  "fetched": {
+    "fetched_at_utc": "2026-03-17T11:37:31.650693+00:00",
+    "source_url": "https://retsinformation.dk/eli/lta/2019/773",
+    "original_source_url": "https://retsinformation.dk/eli/lta/2019/773",
+    "candidate_base_urls": [
+      "https://retsinformation.dk/eli/lta/2019/773"
+    ],
+    "pdf_url": "https://retsinformation.dk/eli/lta/2019/773/pdf",
+    "rdfa_url": "https://retsinformation.dk/eli/lta/2019/773.rdfa",
+    "source_domain": "retsinformation.dk",
+    "source_path": "/eli/lta/2019/773",
+    "page_title": "Retsinformation",
+    "html": {
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 279,
+      "bytes": 5265,
+      "sha1": "b799edc063ff0a6e2298afd6968fad2779014778",
+      "file": "source.html"
+    },
+    "pdf": {
+      "available": true,
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "elapsed_ms": 284,
+      "bytes": 98114,
+      "sha1": "a130be5d1f2ec55fb6fa6cd11e5b75e1d114c61c",
+      "file": "source.pdf"
+    },
+    "rdfa": {
+      "status_code": 200,
+      "content_type": "application/json; charset=utf-8",
+      "file": "source.rdfa"
+    },
+    "full_text": {
+      "file": "full_text_da.txt",
+      "chars": 13605,
+      "source": "pdf"
+    }
+  },
+  "language": "da",
+  "source_type": "law"
+}

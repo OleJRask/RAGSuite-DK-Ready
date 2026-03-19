@@ -1,0 +1,75 @@
+{
+  "csv_row": {
+    "Rank": "A",
+    "DokumentType": "Lovbekendtgørelse",
+    "Titel": "Bekendtgørelse af lov om retssikkerhed og administration på det sociale område",
+    "PopulærTitel": "Retssikkerhedsloven",
+    "Ressort": "Social- og Boligministeriet",
+    "AdministrerendeMyndighed": "",
+    "JournalNummer": "Social- og Boligmin., j.nr. 2025-5627",
+    "Nummer": "354",
+    "År": "2025",
+    "DokumentId": "DH002354",
+    "ACCN": "A20250035429",
+    "Publiceringsmedie": "Lovtidende A",
+    "UndtagetFraOffentliggørelse": "",
+    "GeografiskDækning": "Fremgår af forskriften",
+    "UnderskriftDato": "20250402",
+    "PubliceretTidspunkt": "20250408",
+    "SidstPubliceretTidspunkt": "20250408",
+    "BekendtgørelsesDato": "20250408",
+    "HistoriskDato": "",
+    "Historisk": "False",
+    "RedaktionelNote": "",
+    "OmtryksNote": "",
+    "AlternativeMedierNote": "",
+    "AnfoerINote": "",
+    "HjemmelVedroerer": "",
+    "SenereAendringer": "LOV nr 1703 af 30/12/2024,LOV nr 407 af 29/04/2025,LOV nr 745 af 20/06/2025,LOV nr 1760 af 29/12/2025,LOV nr 1750 af 29/12/2025",
+    "ÆndrerI": "",
+    "Tiltræder": "",
+    "EliUrl": "https://retsinformation.dk/eli/lta/2025/354"
+  },
+  "fetched": {
+    "fetched_at_utc": "2026-03-17T11:37:02.667832+00:00",
+    "source_url": "https://retsinformation.dk/eli/lta/2025/354",
+    "original_source_url": "https://retsinformation.dk/eli/lta/2025/354",
+    "candidate_base_urls": [
+      "https://retsinformation.dk/eli/lta/2025/354"
+    ],
+    "pdf_url": "https://retsinformation.dk/eli/lta/2025/354/pdf",
+    "rdfa_url": "https://retsinformation.dk/eli/lta/2025/354.rdfa",
+    "source_domain": "retsinformation.dk",
+    "source_path": "/eli/lta/2025/354",
+    "page_title": "Retsinformation",
+    "html": {
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 303,
+      "bytes": 5298,
+      "sha1": "2ee2880903dfd0fabfc868160294fa7d0ea5b504",
+      "file": "source.html"
+    },
+    "pdf": {
+      "available": true,
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "elapsed_ms": 339,
+      "bytes": 335912,
+      "sha1": "ca171d060aaa24eefab8f44dc518ceee694b3fe5",
+      "file": "source.pdf"
+    },
+    "rdfa": {
+      "status_code": 200,
+      "content_type": "application/json; charset=utf-8",
+      "file": "source.rdfa"
+    },
+    "full_text": {
+      "file": "full_text_da.txt",
+      "chars": 104963,
+      "source": "pdf"
+    }
+  },
+  "language": "da",
+  "source_type": "law"
+}

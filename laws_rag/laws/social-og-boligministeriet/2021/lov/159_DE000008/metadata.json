@@ -1,0 +1,75 @@
+{
+  "csv_row": {
+    "Rank": "A",
+    "DokumentType": "Lov",
+    "Titel": "Lov om forebyggelse af smitte med covid-19, når arbejdsgivere stiller bolig til rådighed for ansatte",
+    "PopulærTitel": "",
+    "Ressort": "Social- og Boligministeriet",
+    "AdministrerendeMyndighed": "",
+    "JournalNummer": "Indenrigs- og Boligmin., j.nr. 2020-8389",
+    "Nummer": "159",
+    "År": "2021",
+    "DokumentId": "DE000008",
+    "ACCN": "A20210015930",
+    "Publiceringsmedie": "Lovtidende A",
+    "UndtagetFraOffentliggørelse": "",
+    "GeografiskDækning": "Fremgår af forskriften",
+    "UnderskriftDato": "20210202",
+    "PubliceretTidspunkt": "20210202",
+    "SidstPubliceretTidspunkt": "20210202",
+    "BekendtgørelsesDato": "20210202",
+    "HistoriskDato": "",
+    "Historisk": "False",
+    "RedaktionelNote": "",
+    "OmtryksNote": "",
+    "AlternativeMedierNote": "",
+    "AnfoerINote": "",
+    "HjemmelVedroerer": "",
+    "SenereAendringer": "LOV nr 1440 af 29/06/2021",
+    "ÆndrerI": "LBK nr 1144 af 14/09/2018",
+    "Tiltræder": "",
+    "EliUrl": "https://retsinformation.dk/eli/lta/2021/159"
+  },
+  "fetched": {
+    "fetched_at_utc": "2026-03-17T11:37:22.164002+00:00",
+    "source_url": "https://retsinformation.dk/eli/lta/2021/159",
+    "original_source_url": "https://retsinformation.dk/eli/lta/2021/159",
+    "candidate_base_urls": [
+      "https://retsinformation.dk/eli/lta/2021/159"
+    ],
+    "pdf_url": "https://retsinformation.dk/eli/lta/2021/159/pdf",
+    "rdfa_url": "https://retsinformation.dk/eli/lta/2021/159.rdfa",
+    "source_domain": "retsinformation.dk",
+    "source_path": "/eli/lta/2021/159",
+    "page_title": "Retsinformation",
+    "html": {
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 281,
+      "bytes": 5293,
+      "sha1": "78b6df68699aee557bfc0f5a4f12793689929091",
+      "file": "source.html"
+    },
+    "pdf": {
+      "available": true,
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "elapsed_ms": 315,
+      "bytes": 159922,
+      "sha1": "dffe1fbf675e3d2fbffe8f617fd07aafcb7c4fd4",
+      "file": "source.pdf"
+    },
+    "rdfa": {
+      "status_code": 200,
+      "content_type": "application/json; charset=utf-8",
+      "file": "source.rdfa"
+    },
+    "full_text": {
+      "file": "full_text_da.txt",
+      "chars": 8419,
+      "source": "pdf"
+    }
+  },
+  "language": "da",
+  "source_type": "law"
+}

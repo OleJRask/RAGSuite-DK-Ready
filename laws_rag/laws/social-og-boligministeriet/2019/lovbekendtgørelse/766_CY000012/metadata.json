@@ -1,0 +1,75 @@
+{
+  "csv_row": {
+    "Rank": "A",
+    "DokumentType": "Lovbekendtgørelse",
+    "Titel": "Bekendtgørelse af lov om Familieretshuset",
+    "PopulærTitel": "Familieretshusloven",
+    "Ressort": "Social- og Boligministeriet",
+    "AdministrerendeMyndighed": "",
+    "JournalNummer": "Social- og Indenrigsmin., j.nr. 2019-2848",
+    "Nummer": "766",
+    "År": "2019",
+    "DokumentId": "CY000012",
+    "ACCN": "A20190076629",
+    "Publiceringsmedie": "Lovtidende A",
+    "UndtagetFraOffentliggørelse": "",
+    "GeografiskDækning": "Fremgår af forskriften",
+    "UnderskriftDato": "20190807",
+    "PubliceretTidspunkt": "20190809",
+    "SidstPubliceretTidspunkt": "20230120",
+    "BekendtgørelsesDato": "20190809",
+    "HistoriskDato": "",
+    "Historisk": "False",
+    "RedaktionelNote": "",
+    "OmtryksNote": "",
+    "AlternativeMedierNote": "",
+    "AnfoerINote": "",
+    "HjemmelVedroerer": "",
+    "SenereAendringer": "LOV nr 962 af 26/06/2020,LOV nr 969 af 26/06/2020,LOV nr 227 af 15/02/2022,LOV nr 344 af 22/03/2022,LOV nr 753 af 13/06/2023,LOV nr 754 af 13/06/2023,LOV nr 1687 af 30/12/2024,LOV nr 1688 af 30/12/2024,LOV nr 469 af 14/05/2025,LOV nr 1642 af 16/12/2025",
+    "ÆndrerI": "",
+    "Tiltræder": "",
+    "EliUrl": "https://retsinformation.dk/eli/lta/2019/766"
+  },
+  "fetched": {
+    "fetched_at_utc": "2026-03-17T11:37:35.693868+00:00",
+    "source_url": "https://retsinformation.dk/eli/lta/2019/766",
+    "original_source_url": "https://retsinformation.dk/eli/lta/2019/766",
+    "candidate_base_urls": [
+      "https://retsinformation.dk/eli/lta/2019/766"
+    ],
+    "pdf_url": "https://retsinformation.dk/eli/lta/2019/766/pdf",
+    "rdfa_url": "https://retsinformation.dk/eli/lta/2019/766.rdfa",
+    "source_domain": "retsinformation.dk",
+    "source_path": "/eli/lta/2019/766",
+    "page_title": "Retsinformation",
+    "html": {
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 272,
+      "bytes": 5251,
+      "sha1": "bd28e018cf633348857b12e2f1ff944ec4a60a6c",
+      "file": "source.html"
+    },
+    "pdf": {
+      "available": true,
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "elapsed_ms": 296,
+      "bytes": 115035,
+      "sha1": "a4d3749efdceaa5f8ceec0b836e494fed1528cef",
+      "file": "source.pdf"
+    },
+    "rdfa": {
+      "status_code": 200,
+      "content_type": "application/json; charset=utf-8",
+      "file": "source.rdfa"
+    },
+    "full_text": {
+      "file": "full_text_da.txt",
+      "chars": 37222,
+      "source": "pdf"
+    }
+  },
+  "language": "da",
+  "source_type": "law"
+}

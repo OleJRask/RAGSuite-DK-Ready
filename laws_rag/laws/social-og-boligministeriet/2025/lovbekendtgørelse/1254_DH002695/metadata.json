@@ -1,0 +1,75 @@
+{
+  "csv_row": {
+    "Rank": "A",
+    "DokumentType": "Lovbekendtgørelse",
+    "Titel": "Bekendtgørelse af lov om friplejeboliger",
+    "PopulærTitel": "Friplejeboligloven",
+    "Ressort": "Social- og Boligministeriet",
+    "AdministrerendeMyndighed": "Social- og Boligstyrelsen",
+    "JournalNummer": "Social- og Boligmin.,\\n Social- og Boligstyrelsen, j.nr. 2025-6187",
+    "Nummer": "1254",
+    "År": "2025",
+    "DokumentId": "DH002695",
+    "ACCN": "A20250125429",
+    "Publiceringsmedie": "Lovtidende A",
+    "UndtagetFraOffentliggørelse": "",
+    "GeografiskDækning": "Fremgår af forskriften",
+    "UnderskriftDato": "20251028",
+    "PubliceretTidspunkt": "20251101",
+    "SidstPubliceretTidspunkt": "20251101",
+    "BekendtgørelsesDato": "20251101",
+    "HistoriskDato": "",
+    "Historisk": "False",
+    "RedaktionelNote": "",
+    "OmtryksNote": "",
+    "AlternativeMedierNote": "",
+    "AnfoerINote": "",
+    "HjemmelVedroerer": "",
+    "SenereAendringer": "",
+    "ÆndrerI": "",
+    "Tiltræder": "",
+    "EliUrl": "https://retsinformation.dk/eli/lta/2025/1254"
+  },
+  "fetched": {
+    "fetched_at_utc": "2026-03-17T11:36:59.106784+00:00",
+    "source_url": "https://retsinformation.dk/eli/lta/2025/1254",
+    "original_source_url": "https://retsinformation.dk/eli/lta/2025/1254",
+    "candidate_base_urls": [
+      "https://retsinformation.dk/eli/lta/2025/1254"
+    ],
+    "pdf_url": "https://retsinformation.dk/eli/lta/2025/1254/pdf",
+    "rdfa_url": "https://retsinformation.dk/eli/lta/2025/1254.rdfa",
+    "source_domain": "retsinformation.dk",
+    "source_path": "/eli/lta/2025/1254",
+    "page_title": "Retsinformation",
+    "html": {
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 329,
+      "bytes": 5252,
+      "sha1": "07aa764835f4c9e511d3c7a39da7fb14f5bd0362",
+      "file": "source.html"
+    },
+    "pdf": {
+      "available": true,
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "elapsed_ms": 361,
+      "bytes": 328135,
+      "sha1": "80869db0ebf28855f12cbbd474e55a30c083545b",
+      "file": "source.pdf"
+    },
+    "rdfa": {
+      "status_code": 200,
+      "content_type": "application/json; charset=utf-8",
+      "file": "source.rdfa"
+    },
+    "full_text": {
+      "file": "full_text_da.txt",
+      "chars": 107031,
+      "source": "pdf"
+    }
+  },
+  "language": "da",
+  "source_type": "law"
+}

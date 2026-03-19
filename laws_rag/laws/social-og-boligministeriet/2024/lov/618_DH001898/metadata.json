@@ -1,0 +1,75 @@
+{
+  "csv_row": {
+    "Rank": "A",
+    "DokumentType": "Lov",
+    "Titel": "Lov om fravigelse af begrænsninger for anvendelsen af dele af arealerne i det almene boligområde Tingbjerg-Utterslevhuse i Københavns Kommune",
+    "PopulærTitel": "",
+    "Ressort": "Social- og Boligministeriet",
+    "AdministrerendeMyndighed": "",
+    "JournalNummer": "Social-, Bolig- og Ældremin., j.nr. 2024-1643",
+    "Nummer": "618",
+    "År": "2024",
+    "DokumentId": "DH001898",
+    "ACCN": "A20240061830",
+    "Publiceringsmedie": "Lovtidende A",
+    "UndtagetFraOffentliggørelse": "",
+    "GeografiskDækning": "Fremgår af forskriften",
+    "UnderskriftDato": "20240611",
+    "PubliceretTidspunkt": "20240612",
+    "SidstPubliceretTidspunkt": "20240612",
+    "BekendtgørelsesDato": "20240612",
+    "HistoriskDato": "",
+    "Historisk": "False",
+    "RedaktionelNote": "",
+    "OmtryksNote": "",
+    "AlternativeMedierNote": "",
+    "AnfoerINote": "",
+    "HjemmelVedroerer": "",
+    "SenereAendringer": "",
+    "ÆndrerI": "",
+    "Tiltræder": "",
+    "EliUrl": "https://retsinformation.dk/eli/lta/2024/618"
+  },
+  "fetched": {
+    "fetched_at_utc": "2026-03-17T11:37:08.013931+00:00",
+    "source_url": "https://retsinformation.dk/eli/lta/2024/618",
+    "original_source_url": "https://retsinformation.dk/eli/lta/2024/618",
+    "candidate_base_urls": [
+      "https://retsinformation.dk/eli/lta/2024/618"
+    ],
+    "pdf_url": "https://retsinformation.dk/eli/lta/2024/618/pdf",
+    "rdfa_url": "https://retsinformation.dk/eli/lta/2024/618.rdfa",
+    "source_domain": "retsinformation.dk",
+    "source_path": "/eli/lta/2024/618",
+    "page_title": "Retsinformation",
+    "html": {
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 276,
+      "bytes": 5339,
+      "sha1": "8980949087c41c9dabe5b8c01e79c588e93deafb",
+      "file": "source.html"
+    },
+    "pdf": {
+      "available": true,
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "elapsed_ms": 507,
+      "bytes": 742885,
+      "sha1": "e56bea977d78928707761f36abad448aca9c5968",
+      "file": "source.pdf"
+    },
+    "rdfa": {
+      "status_code": 200,
+      "content_type": "application/json; charset=utf-8",
+      "file": "source.rdfa"
+    },
+    "full_text": {
+      "file": "full_text_da.txt",
+      "chars": 5464,
+      "source": "pdf"
+    }
+  },
+  "language": "da",
+  "source_type": "law"
+}

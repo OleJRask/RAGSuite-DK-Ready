@@ -1,0 +1,75 @@
+{
+  "csv_row": {
+    "Rank": "A",
+    "DokumentType": "Lov",
+    "Titel": "Lov om anlæg af ny vejforbindelse mellem Tingbjerg og Husum i Københavns Kommune",
+    "PopulærTitel": "",
+    "Ressort": "Social- og Boligministeriet",
+    "AdministrerendeMyndighed": "",
+    "JournalNummer": "Social-, Bolig- og Ældremin., j.nr. 2024-1642",
+    "Nummer": "617",
+    "År": "2024",
+    "DokumentId": "DH001897",
+    "ACCN": "A20240061730",
+    "Publiceringsmedie": "Lovtidende A",
+    "UndtagetFraOffentliggørelse": "",
+    "GeografiskDækning": "Fremgår af forskriften",
+    "UnderskriftDato": "20240611",
+    "PubliceretTidspunkt": "20240612",
+    "SidstPubliceretTidspunkt": "20240612",
+    "BekendtgørelsesDato": "20240612",
+    "HistoriskDato": "",
+    "Historisk": "False",
+    "RedaktionelNote": "",
+    "OmtryksNote": "",
+    "AlternativeMedierNote": "",
+    "AnfoerINote": "",
+    "HjemmelVedroerer": "",
+    "SenereAendringer": "",
+    "ÆndrerI": "",
+    "Tiltræder": "",
+    "EliUrl": "https://retsinformation.dk/eli/lta/2024/617"
+  },
+  "fetched": {
+    "fetched_at_utc": "2026-03-17T11:37:09.150323+00:00",
+    "source_url": "https://retsinformation.dk/eli/lta/2024/617",
+    "original_source_url": "https://retsinformation.dk/eli/lta/2024/617",
+    "candidate_base_urls": [
+      "https://retsinformation.dk/eli/lta/2024/617"
+    ],
+    "pdf_url": "https://retsinformation.dk/eli/lta/2024/617/pdf",
+    "rdfa_url": "https://retsinformation.dk/eli/lta/2024/617.rdfa",
+    "source_domain": "retsinformation.dk",
+    "source_path": "/eli/lta/2024/617",
+    "page_title": "Retsinformation",
+    "html": {
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 292,
+      "bytes": 5273,
+      "sha1": "939f1d5c7a8d38d2507bc7975d7149d8763816f8",
+      "file": "source.html"
+    },
+    "pdf": {
+      "available": true,
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "elapsed_ms": 461,
+      "bytes": 889502,
+      "sha1": "e856e1335c60d62c0b0e68ce2bcb2da8aeaca8d4",
+      "file": "source.pdf"
+    },
+    "rdfa": {
+      "status_code": 200,
+      "content_type": "application/json; charset=utf-8",
+      "file": "source.rdfa"
+    },
+    "full_text": {
+      "file": "full_text_da.txt",
+      "chars": 10904,
+      "source": "pdf"
+    }
+  },
+  "language": "da",
+  "source_type": "law"
+}

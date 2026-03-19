@@ -1,0 +1,75 @@
+{
+  "csv_row": {
+    "Rank": "A",
+    "DokumentType": "Lovbekendtgørelse",
+    "Titel": "Bekendtgørelse af lov om forbud mod forskelsbehandling på grund af handicap",
+    "PopulærTitel": "",
+    "Ressort": "Social- og Boligministeriet",
+    "AdministrerendeMyndighed": "",
+    "JournalNummer": "Social-, Bolig- og Ældremin., j.nr. 2023-5744",
+    "Nummer": "1071",
+    "År": "2023",
+    "DokumentId": "DH001434",
+    "ACCN": "A20230107129",
+    "Publiceringsmedie": "Lovtidende A",
+    "UndtagetFraOffentliggørelse": "",
+    "GeografiskDækning": "Fremgår af forskriften",
+    "UnderskriftDato": "20230810",
+    "PubliceretTidspunkt": "20230811",
+    "SidstPubliceretTidspunkt": "20230811",
+    "BekendtgørelsesDato": "20230811",
+    "HistoriskDato": "",
+    "Historisk": "False",
+    "RedaktionelNote": "",
+    "OmtryksNote": "",
+    "AlternativeMedierNote": "",
+    "AnfoerINote": "",
+    "HjemmelVedroerer": "",
+    "SenereAendringer": "LOV nr 469 af 14/05/2025",
+    "ÆndrerI": "",
+    "Tiltræder": "",
+    "EliUrl": "https://retsinformation.dk/eli/lta/2023/1071"
+  },
+  "fetched": {
+    "fetched_at_utc": "2026-03-17T11:37:16.430666+00:00",
+    "source_url": "https://retsinformation.dk/eli/lta/2023/1071",
+    "original_source_url": "https://retsinformation.dk/eli/lta/2023/1071",
+    "candidate_base_urls": [
+      "https://retsinformation.dk/eli/lta/2023/1071"
+    ],
+    "pdf_url": "https://retsinformation.dk/eli/lta/2023/1071/pdf",
+    "rdfa_url": "https://retsinformation.dk/eli/lta/2023/1071.rdfa",
+    "source_domain": "retsinformation.dk",
+    "source_path": "/eli/lta/2023/1071",
+    "page_title": "Retsinformation",
+    "html": {
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 286,
+      "bytes": 5271,
+      "sha1": "e38b1a899c9cb6c8b88d62aab9aa7ffcb9d3935e",
+      "file": "source.html"
+    },
+    "pdf": {
+      "available": true,
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "elapsed_ms": 321,
+      "bytes": 149499,
+      "sha1": "6f0036dcff71287c352482267bcd08ee022ceedd",
+      "file": "source.pdf"
+    },
+    "rdfa": {
+      "status_code": 200,
+      "content_type": "application/json; charset=utf-8",
+      "file": "source.rdfa"
+    },
+    "full_text": {
+      "file": "full_text_da.txt",
+      "chars": 5424,
+      "source": "pdf"
+    }
+  },
+  "language": "da",
+  "source_type": "law"
+}

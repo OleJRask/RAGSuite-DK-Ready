@@ -1,0 +1,75 @@
+{
+  "csv_row": {
+    "Rank": "A",
+    "DokumentType": "Lovbekendtgørelse",
+    "Titel": "Bekendtgørelse af lov om tolkning til personer med hørehandicap",
+    "PopulærTitel": "Tolkeloven",
+    "Ressort": "Social- og Boligministeriet",
+    "AdministrerendeMyndighed": "",
+    "JournalNummer": "Social- og Integrationsmin., j.nr. 2013-3157",
+    "Nummer": "927",
+    "År": "2013",
+    "DokumentId": "BS005610",
+    "ACCN": "A20130092729",
+    "Publiceringsmedie": "Lovtidende A",
+    "UndtagetFraOffentliggørelse": "",
+    "GeografiskDækning": "Fremgår af forskriften",
+    "UnderskriftDato": "20130703",
+    "PubliceretTidspunkt": "20130709",
+    "SidstPubliceretTidspunkt": "20130709",
+    "BekendtgørelsesDato": "20130709",
+    "HistoriskDato": "",
+    "Historisk": "False",
+    "RedaktionelNote": "",
+    "OmtryksNote": "",
+    "AlternativeMedierNote": "",
+    "AnfoerINote": "",
+    "HjemmelVedroerer": "",
+    "SenereAendringer": "",
+    "ÆndrerI": "",
+    "Tiltræder": "",
+    "EliUrl": "https://retsinformation.dk/eli/lta/2013/927"
+  },
+  "fetched": {
+    "fetched_at_utc": "2026-03-17T11:37:40.831454+00:00",
+    "source_url": "https://retsinformation.dk/eli/lta/2013/927",
+    "original_source_url": "https://retsinformation.dk/eli/lta/2013/927",
+    "candidate_base_urls": [
+      "https://retsinformation.dk/eli/lta/2013/927"
+    ],
+    "pdf_url": "https://retsinformation.dk/eli/lta/2013/927/pdf",
+    "rdfa_url": "https://retsinformation.dk/eli/lta/2013/927.rdfa",
+    "source_domain": "retsinformation.dk",
+    "source_path": "/eli/lta/2013/927",
+    "page_title": "Retsinformation",
+    "html": {
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 242,
+      "bytes": 5269,
+      "sha1": "2f25d73c5e8225dd04225e6a71ee937284c0cebc",
+      "file": "source.html"
+    },
+    "pdf": {
+      "available": true,
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "elapsed_ms": 298,
+      "bytes": 115175,
+      "sha1": "2bbaff25ebc126c8b8306d610e90600a673784c3",
+      "file": "source.pdf"
+    },
+    "rdfa": {
+      "status_code": 200,
+      "content_type": "application/json; charset=utf-8",
+      "file": "source.rdfa"
+    },
+    "full_text": {
+      "file": "full_text_da.txt",
+      "chars": 8603,
+      "source": "pdf"
+    }
+  },
+  "language": "da",
+  "source_type": "law"
+}

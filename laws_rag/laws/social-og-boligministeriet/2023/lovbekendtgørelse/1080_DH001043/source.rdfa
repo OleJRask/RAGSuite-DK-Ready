@@ -1,0 +1,867 @@
+[
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2023/1080/dan",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:is_realized_by"
+  },
+  {
+    "content": "2023-08-14",
+    "datatype": "xsd:date",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:date_document"
+  },
+  {
+    "content": "2023-08-16",
+    "datatype": "xsd:date",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:date_publication"
+  },
+  {
+    "content": "1080",
+    "datatype": "xsd:string",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:number"
+  },
+  {
+    "resource": "http://www.retsinformation.dk/eli/resource/authority/type_document#LBKH",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:type_document"
+  },
+  {
+    "resource": "http://www.retsinformation.dk/eli/resource/authority/passed_by#REG",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:passed_by"
+  },
+  {
+    "resource": "http://www.retsinformation.dk/eli/resource/authority/relevant_for#INDOC",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:relevant_for"
+  },
+  {
+    "content": "Social- og Boligministeriet",
+    "datatype": "xsd:string",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:responsibility_of"
+  },
+  {
+    "resource": "eli:InForce-inForce",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:in_force"
+  },
+  {
+    "content": "A20230108029",
+    "datatype": "xsd:string",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:id_local"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2025/469",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:changed_by"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2019/771",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:consolidates"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2020/962",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:consolidates"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2020/969",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:consolidates"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/1969/545",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2015/1303",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2019/129",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2019/285",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2019/286",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2019/289",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2019/565",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2020/990",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2023/633",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2015/11344",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2004/9659",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/mt/2005/29",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2005/9768",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2002/9602",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1991/11019",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1993/60564",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1983/11036",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1991/11041",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1989/11046",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1987/51415",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1991/11056",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1991/11060",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1992/60507",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1988/11064",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1987/11067",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1991/11067",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1991/11078",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1991/11079",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1988/11086",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1990/60465",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1990/11095",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1992/11095",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1989/11099",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1989/11103",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1987/51418",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1993/11112",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1990/11117",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1986/11122",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1985/11131",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1991/11140",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1987/51426",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1991/11163",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1991/11172",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1987/11193",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1990/11205",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1990/11207",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1991/11208",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1991/60541",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1988/11215",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1990/11231",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1991/60543",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1991/11241",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1991/11283",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1992/11017",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1991/11149",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1991/11256",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1989/12070",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/mt/1989/137",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/mt/1924/147",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/mt/1969/260",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1990/12000",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1990/12002",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1989/12048",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1998/9428",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1998/9429",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1998/9433",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1998/9435",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1998/9436",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1998/9437",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1998/9442",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2003/9807",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2008/9857",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2009/9958",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2009/10034",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2010/9677",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/mt/2011/106",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/mt/2012/7",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/mt/2012/20",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2013/9098",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2013/9794",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2014/9945",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2015/9715",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2015/11286",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2016/9093",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1991/60345",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2016/10357",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2017/9349",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2017/10276",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2017/10277",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2018/10094",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2019/9138",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2019/9255",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2019/9261",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2019/9277",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1991/60530",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2019/10184",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2020/9107",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2020/9397",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2020/9402",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2020/9424",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2021/9029",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2021/10007",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2022/9005",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2022/10315",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2022/10413",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2022/10410",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2023/1361",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2023/10046",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2023/10074",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2023/10244",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2024/1410",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2024/1758",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2024/10046",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2024/10137",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2025/9883",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2025/1442",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2025/10225",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2025/10267",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:basis_for"
+  },
+  {
+    "content": "Carina Fogt-Nielsen",
+    "datatype": "xsd:string",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:countersigned_by"
+  },
+  {
+    "typeof": "eli:LegalResource",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "rdf:type"
+  },
+  {
+    "content": "https://retsinformation.dk/{pubMedia}/{year}/{number}",
+    "datatype": "eli:uri_schema",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080",
+    "property": "eli:uri_schema"
+  },
+  {
+    "content": "Bekendtgørelse af lov om ægteskabs indgåelse og opløsning",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080/dan",
+    "property": "eli:title"
+  },
+  {
+    "content": "Ægteskabsloven",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080/dan",
+    "property": "eli:title_alternative"
+  },
+  {
+    "content": "LBK nr 1080 af 14/08/2023",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080/dan",
+    "property": "eli:title_short"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2023/1080/dan/xml",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080/dan",
+    "property": "eli:is_embodied_by"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2023/1080/dan/html",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080/dan",
+    "property": "eli:is_embodied_by"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2023/1080/dan/pdf",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080/dan",
+    "property": "eli:is_embodied_by"
+  },
+  {
+    "resource": "http://publications.europa.eu/resource/authority/language/dan",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080/dan",
+    "property": "eli:language"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2023/1080",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080/dan",
+    "property": "eli:realizes"
+  },
+  {
+    "typeof": "eli:LegalExpression",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080/dan",
+    "property": "rdf:type"
+  },
+  {
+    "content": "https://retsinformation.dk/{pubMedia}/{year}/{number}/{language}",
+    "datatype": "eli:uri_schema",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080/dan",
+    "property": "eli:uri_schema"
+  },
+  {
+    "typeof": "eli:Format",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080/dan/xml",
+    "property": "rdf:type"
+  },
+  {
+    "resource": "http://www.iana.org/assignments/media-types/application/xml",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080/dan/xml",
+    "property": "eli:media_type"
+  },
+  {
+    "resource": "http://www.iana.org/assignments/media-types/application/xml",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080/dan/xml",
+    "property": "eli:format"
+  },
+  {
+    "content": "Retsinformation",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080/dan/xml",
+    "property": "eli:published_in"
+  },
+  {
+    "content": "Civilstyrelsen",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080/dan/xml",
+    "property": "eli:publisher"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2023/1080/dan",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080/dan/xml",
+    "property": "eli:embodies"
+  },
+  {
+    "resource": "eli:LegalValue-official",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080/dan/xml",
+    "property": "eli:legal_value"
+  },
+  {
+    "content": "https://retsinformation.dk/{pubMedia}/{year}/{number}/{language}/{format}",
+    "datatype": "eli:uri_schema",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080/dan/xml",
+    "property": "eli:uri_schema"
+  },
+  {
+    "typeof": "eli:Format",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080/dan/html",
+    "property": "rdf:type"
+  },
+  {
+    "resource": "http://www.iana.org/assignments/media-types/text/html",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080/dan/html",
+    "property": "eli:media_type"
+  },
+  {
+    "resource": "http://www.iana.org/assignments/media-types/text/html",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080/dan/html",
+    "property": "eli:format"
+  },
+  {
+    "content": "Retsinformation",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080/dan/html",
+    "property": "eli:published_in"
+  },
+  {
+    "content": "Civilstyrelsen",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080/dan/html",
+    "property": "eli:publisher"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2023/1080/dan",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080/dan/html",
+    "property": "eli:embodies"
+  },
+  {
+    "resource": "eli:LegalValue-official",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080/dan/html",
+    "property": "eli:legal_value"
+  },
+  {
+    "content": "https://retsinformation.dk/{pubMedia}/{year}/{number}/{language}/{format}",
+    "datatype": "eli:uri_schema",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080/dan/html",
+    "property": "eli:uri_schema"
+  },
+  {
+    "typeof": "eli:Format",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080/dan/pdf",
+    "property": "rdf:type"
+  },
+  {
+    "resource": "http://www.iana.org/assignments/media-types/application/pdf",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080/dan/pdf",
+    "property": "eli:media_type"
+  },
+  {
+    "resource": "http://www.iana.org/assignments/media-types/application/pdf;type=signed",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080/dan/pdf",
+    "property": "eli:format"
+  },
+  {
+    "content": "Retsinformation",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080/dan/pdf",
+    "property": "eli:published_in"
+  },
+  {
+    "content": "Civilstyrelsen",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080/dan/pdf",
+    "property": "eli:publisher"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2023/1080/dan",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080/dan/pdf",
+    "property": "eli:embodies"
+  },
+  {
+    "resource": "eli:LegalValue-definitive",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080/dan/pdf",
+    "property": "eli:legal_value"
+  },
+  {
+    "content": "https://retsinformation.dk/{pubMedia}/{year}/{number}/{language}/{format}",
+    "datatype": "eli:uri_schema",
+    "about": "https://retsinformation.dk/eli/lta/2023/1080/dan/pdf",
+    "property": "eli:uri_schema"
+  }
+]

@@ -1,0 +1,75 @@
+{
+  "csv_row": {
+    "Rank": "A",
+    "DokumentType": "Lovbekendtgørelse",
+    "Titel": "Bekendtgørelse af lov om international fuldbyrdelse af forældremyndighedsafgørelser m.v. (internationale børnebortførelser)",
+    "PopulærTitel": "Børnebortførelsesloven",
+    "Ressort": "Social- og Boligministeriet",
+    "AdministrerendeMyndighed": "",
+    "JournalNummer": "Social-, Bolig- og Ældremin., j.nr. 2022-6086",
+    "Nummer": "1078",
+    "År": "2023",
+    "DokumentId": "DH001055",
+    "ACCN": "A20230107829",
+    "Publiceringsmedie": "Lovtidende A",
+    "UndtagetFraOffentliggørelse": "",
+    "GeografiskDækning": "Fremgår af forskriften",
+    "UnderskriftDato": "20230811",
+    "PubliceretTidspunkt": "20230815",
+    "SidstPubliceretTidspunkt": "20230815",
+    "BekendtgørelsesDato": "20230815",
+    "HistoriskDato": "",
+    "Historisk": "False",
+    "RedaktionelNote": "",
+    "OmtryksNote": "",
+    "AlternativeMedierNote": "",
+    "AnfoerINote": "",
+    "HjemmelVedroerer": "",
+    "SenereAendringer": "LOV nr 1687 af 30/12/2024,LOV nr 469 af 14/05/2025",
+    "ÆndrerI": "",
+    "Tiltræder": "",
+    "EliUrl": "https://retsinformation.dk/eli/lta/2023/1078"
+  },
+  "fetched": {
+    "fetched_at_utc": "2026-03-17T11:37:13.410321+00:00",
+    "source_url": "https://retsinformation.dk/eli/lta/2023/1078",
+    "original_source_url": "https://retsinformation.dk/eli/lta/2023/1078",
+    "candidate_base_urls": [
+      "https://retsinformation.dk/eli/lta/2023/1078"
+    ],
+    "pdf_url": "https://retsinformation.dk/eli/lta/2023/1078/pdf",
+    "rdfa_url": "https://retsinformation.dk/eli/lta/2023/1078.rdfa",
+    "source_domain": "retsinformation.dk",
+    "source_path": "/eli/lta/2023/1078",
+    "page_title": "Retsinformation",
+    "html": {
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 256,
+      "bytes": 5369,
+      "sha1": "8a89b02b881e2cd5c221911f2c5a5894ad79c047",
+      "file": "source.html"
+    },
+    "pdf": {
+      "available": true,
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "elapsed_ms": 442,
+      "bytes": 176553,
+      "sha1": "b994759a965bd5cc16c4a36610938ffc56ea58c4",
+      "file": "source.pdf"
+    },
+    "rdfa": {
+      "status_code": 200,
+      "content_type": "application/json; charset=utf-8",
+      "file": "source.rdfa"
+    },
+    "full_text": {
+      "file": "full_text_da.txt",
+      "chars": 16245,
+      "source": "pdf"
+    }
+  },
+  "language": "da",
+  "source_type": "law"
+}

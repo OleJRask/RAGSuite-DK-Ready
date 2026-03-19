@@ -1,0 +1,386 @@
+[
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2010/1712/dan",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712",
+    "property": "eli:is_realized_by"
+  },
+  {
+    "content": "2010-12-16",
+    "datatype": "xsd:date",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712",
+    "property": "eli:date_document"
+  },
+  {
+    "content": "2011-01-04",
+    "datatype": "xsd:date",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712",
+    "property": "eli:date_publication"
+  },
+  {
+    "content": "1712",
+    "datatype": "xsd:string",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712",
+    "property": "eli:number"
+  },
+  {
+    "resource": "http://www.retsinformation.dk/eli/resource/authority/type_document#LBKH",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712",
+    "property": "eli:type_document"
+  },
+  {
+    "resource": "http://www.retsinformation.dk/eli/resource/authority/passed_by#REG",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712",
+    "property": "eli:passed_by"
+  },
+  {
+    "resource": "http://www.retsinformation.dk/eli/resource/authority/relevant_for#INDOC",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712",
+    "property": "eli:relevant_for"
+  },
+  {
+    "content": "Social- og Boligministeriet",
+    "datatype": "xsd:string",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712",
+    "property": "eli:responsibility_of"
+  },
+  {
+    "resource": "eli:InForce-inForce",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712",
+    "property": "eli:in_force"
+  },
+  {
+    "content": "A20100171229",
+    "datatype": "xsd:string",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712",
+    "property": "eli:id_local"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2011/623",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712",
+    "property": "eli:changed_by"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/1971/228",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712",
+    "property": "eli:consolidates"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2004/484",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712",
+    "property": "eli:consolidates"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2005/413",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712",
+    "property": "eli:consolidates"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2004/1394",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2006/948",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/1997/282",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2009/1220",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2009/1469",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2010/1117",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2010/1381",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2003/9833",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2004/9067",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2004/9099",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/mt/1990/3",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/mt/1983/144",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/mt/1993/21",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/mt/1994/39",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/mt/1993/245",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/mt/1994/22",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/1988/11338",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/mt/2008/17",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2008/9886",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2012/9195",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2013/118",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2013/1179",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2016/9611",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712",
+    "property": "eli:basis_for"
+  },
+  {
+    "content": "Finn Lauritzen",
+    "datatype": "xsd:string",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712",
+    "property": "eli:countersigned_by"
+  },
+  {
+    "typeof": "eli:LegalResource",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712",
+    "property": "rdf:type"
+  },
+  {
+    "content": "https://retsinformation.dk/{pubMedia}/{year}/{number}",
+    "datatype": "eli:uri_schema",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712",
+    "property": "eli:uri_schema"
+  },
+  {
+    "content": "Bekendtgørelse af lov om statens byggevirksomhed m.v.",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712/dan",
+    "property": "eli:title"
+  },
+  {
+    "content": "LBK nr 1712 af 16/12/2010",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712/dan",
+    "property": "eli:title_short"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2010/1712/dan/xml",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712/dan",
+    "property": "eli:is_embodied_by"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2010/1712/dan/html",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712/dan",
+    "property": "eli:is_embodied_by"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2010/1712/dan/pdf",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712/dan",
+    "property": "eli:is_embodied_by"
+  },
+  {
+    "resource": "http://publications.europa.eu/resource/authority/language/dan",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712/dan",
+    "property": "eli:language"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2010/1712",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712/dan",
+    "property": "eli:realizes"
+  },
+  {
+    "typeof": "eli:LegalExpression",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712/dan",
+    "property": "rdf:type"
+  },
+  {
+    "content": "https://retsinformation.dk/{pubMedia}/{year}/{number}/{language}",
+    "datatype": "eli:uri_schema",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712/dan",
+    "property": "eli:uri_schema"
+  },
+  {
+    "typeof": "eli:Format",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712/dan/xml",
+    "property": "rdf:type"
+  },
+  {
+    "resource": "http://www.iana.org/assignments/media-types/application/xml",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712/dan/xml",
+    "property": "eli:media_type"
+  },
+  {
+    "resource": "http://www.iana.org/assignments/media-types/application/xml",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712/dan/xml",
+    "property": "eli:format"
+  },
+  {
+    "content": "Retsinformation",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712/dan/xml",
+    "property": "eli:published_in"
+  },
+  {
+    "content": "Civilstyrelsen",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712/dan/xml",
+    "property": "eli:publisher"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2010/1712/dan",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712/dan/xml",
+    "property": "eli:embodies"
+  },
+  {
+    "resource": "eli:LegalValue-official",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712/dan/xml",
+    "property": "eli:legal_value"
+  },
+  {
+    "content": "https://retsinformation.dk/{pubMedia}/{year}/{number}/{language}/{format}",
+    "datatype": "eli:uri_schema",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712/dan/xml",
+    "property": "eli:uri_schema"
+  },
+  {
+    "typeof": "eli:Format",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712/dan/html",
+    "property": "rdf:type"
+  },
+  {
+    "resource": "http://www.iana.org/assignments/media-types/text/html",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712/dan/html",
+    "property": "eli:media_type"
+  },
+  {
+    "resource": "http://www.iana.org/assignments/media-types/text/html",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712/dan/html",
+    "property": "eli:format"
+  },
+  {
+    "content": "Retsinformation",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712/dan/html",
+    "property": "eli:published_in"
+  },
+  {
+    "content": "Civilstyrelsen",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712/dan/html",
+    "property": "eli:publisher"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2010/1712/dan",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712/dan/html",
+    "property": "eli:embodies"
+  },
+  {
+    "resource": "eli:LegalValue-official",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712/dan/html",
+    "property": "eli:legal_value"
+  },
+  {
+    "content": "https://retsinformation.dk/{pubMedia}/{year}/{number}/{language}/{format}",
+    "datatype": "eli:uri_schema",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712/dan/html",
+    "property": "eli:uri_schema"
+  },
+  {
+    "typeof": "eli:Format",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712/dan/pdf",
+    "property": "rdf:type"
+  },
+  {
+    "resource": "http://www.iana.org/assignments/media-types/application/pdf",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712/dan/pdf",
+    "property": "eli:media_type"
+  },
+  {
+    "resource": "http://www.iana.org/assignments/media-types/application/pdf;type=signed",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712/dan/pdf",
+    "property": "eli:format"
+  },
+  {
+    "content": "Retsinformation",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712/dan/pdf",
+    "property": "eli:published_in"
+  },
+  {
+    "content": "Civilstyrelsen",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712/dan/pdf",
+    "property": "eli:publisher"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2010/1712/dan",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712/dan/pdf",
+    "property": "eli:embodies"
+  },
+  {
+    "resource": "eli:LegalValue-definitive",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712/dan/pdf",
+    "property": "eli:legal_value"
+  },
+  {
+    "content": "https://retsinformation.dk/{pubMedia}/{year}/{number}/{language}/{format}",
+    "datatype": "eli:uri_schema",
+    "about": "https://retsinformation.dk/eli/lta/2010/1712/dan/pdf",
+    "property": "eli:uri_schema"
+  }
+]

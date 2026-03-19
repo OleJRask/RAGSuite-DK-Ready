@@ -1,0 +1,75 @@
+{
+  "csv_row": {
+    "Rank": "A",
+    "DokumentType": "Lovbekendtgørelse",
+    "Titel": "Bekendtgørelse af lov om social service",
+    "PopulærTitel": "Serviceloven",
+    "Ressort": "Social- og Boligministeriet",
+    "AdministrerendeMyndighed": "",
+    "JournalNummer": "Social- og Boligmin., j.nr. 2020-7863",
+    "Nummer": "1129",
+    "År": "2025",
+    "DokumentId": "DH002686",
+    "ACCN": "A20250112929",
+    "Publiceringsmedie": "Lovtidende A",
+    "UndtagetFraOffentliggørelse": "",
+    "GeografiskDækning": "Fremgår af forskriften",
+    "UnderskriftDato": "20250922",
+    "PubliceretTidspunkt": "20250925",
+    "SidstPubliceretTidspunkt": "20250925",
+    "BekendtgørelsesDato": "20250925",
+    "HistoriskDato": "",
+    "Historisk": "False",
+    "RedaktionelNote": "",
+    "OmtryksNote": "",
+    "AlternativeMedierNote": "",
+    "AnfoerINote": "",
+    "HjemmelVedroerer": "",
+    "SenereAendringer": "LOV nr 716 af 20/06/2025,LOV nr 745 af 20/06/2025,LOV nr 1344 af 25/11/2025,LOV nr 136 af 27/01/2026,LOV nr 307 af 24/02/2026",
+    "ÆndrerI": "",
+    "Tiltræder": "",
+    "EliUrl": "https://retsinformation.dk/eli/lta/2025/1129"
+  },
+  "fetched": {
+    "fetched_at_utc": "2026-03-17T11:37:01.103456+00:00",
+    "source_url": "https://retsinformation.dk/eli/lta/2025/1129",
+    "original_source_url": "https://retsinformation.dk/eli/lta/2025/1129",
+    "candidate_base_urls": [
+      "https://retsinformation.dk/eli/lta/2025/1129"
+    ],
+    "pdf_url": "https://retsinformation.dk/eli/lta/2025/1129/pdf",
+    "rdfa_url": "https://retsinformation.dk/eli/lta/2025/1129.rdfa",
+    "source_domain": "retsinformation.dk",
+    "source_path": "/eli/lta/2025/1129",
+    "page_title": "Retsinformation",
+    "html": {
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 281,
+      "bytes": 5245,
+      "sha1": "13e7516bfd1ba23bfa00c75aa05c36c33d10121a",
+      "file": "source.html"
+    },
+    "pdf": {
+      "available": true,
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "elapsed_ms": 368,
+      "bytes": 505423,
+      "sha1": "947a56c9a4a73406484c989be51eb1986940d402",
+      "file": "source.pdf"
+    },
+    "rdfa": {
+      "status_code": 200,
+      "content_type": "application/json; charset=utf-8",
+      "file": "source.rdfa"
+    },
+    "full_text": {
+      "file": "full_text_da.txt",
+      "chars": 188894,
+      "source": "pdf"
+    }
+  },
+  "language": "da",
+  "source_type": "law"
+}

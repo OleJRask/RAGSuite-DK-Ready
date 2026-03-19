@@ -1,0 +1,13 @@
+{
+  "generated_at_utc": "2026-03-18T13:07:57.626689+00:00",
+  "input_csv": "C:\\RAG\\FilteredLaws.csv",
+  "output_dir": "C:\\RAG\\laws_rag",
+  "rows_total_with_eliurl": 49,
+  "rows_considered": 49,
+  "items": 49,
+  "failed": 0,
+  "recovered_via_fallback": 0,
+  "html_only_successes": 0,
+  "documents": 0,
+  "chunks": 0
+}

@@ -1,0 +1,75 @@
+{
+  "csv_row": {
+    "Rank": "A",
+    "DokumentType": "Lov",
+    "Titel": "Lov om statstilskud til renoverings- og bygningsarbejder og energibesparende materialer i helårsboliger",
+    "PopulærTitel": "",
+    "Ressort": "Social- og Boligministeriet",
+    "AdministrerendeMyndighed": "Økonomi- og Erhvervsministeriet",
+    "JournalNummer": "Økonomi- og Erhvervsmin.,\\nErhvervs- og Byggestyrelsen, j.nr. 09/00825",
+    "Nummer": "275",
+    "År": "2009",
+    "DokumentId": "AU003611",
+    "ACCN": "A20090027530",
+    "Publiceringsmedie": "Lovtidende A",
+    "UndtagetFraOffentliggørelse": "",
+    "GeografiskDækning": "Fremgår af forskriften",
+    "UnderskriftDato": "20090407",
+    "PubliceretTidspunkt": "20090408",
+    "SidstPubliceretTidspunkt": "20090408",
+    "BekendtgørelsesDato": "20090408",
+    "HistoriskDato": "",
+    "Historisk": "False",
+    "RedaktionelNote": "",
+    "OmtryksNote": "",
+    "AlternativeMedierNote": "",
+    "AnfoerINote": "",
+    "HjemmelVedroerer": "",
+    "SenereAendringer": "",
+    "ÆndrerI": "LBK nr 176 af 11/03/2009",
+    "Tiltræder": "",
+    "EliUrl": "https://retsinformation.dk/eli/lta/2009/275"
+  },
+  "fetched": {
+    "fetched_at_utc": "2026-03-17T11:37:48.539843+00:00",
+    "source_url": "https://retsinformation.dk/eli/lta/2009/275",
+    "original_source_url": "https://retsinformation.dk/eli/lta/2009/275",
+    "candidate_base_urls": [
+      "https://retsinformation.dk/eli/lta/2009/275"
+    ],
+    "pdf_url": "https://retsinformation.dk/eli/lta/2009/275/pdf",
+    "rdfa_url": "https://retsinformation.dk/eli/lta/2009/275.rdfa",
+    "source_domain": "retsinformation.dk",
+    "source_path": "/eli/lta/2009/275",
+    "page_title": "Retsinformation",
+    "html": {
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 284,
+      "bytes": 5291,
+      "sha1": "ed4a6c1888d5005f7170c02d852babbee8d01892",
+      "file": "source.html"
+    },
+    "pdf": {
+      "available": true,
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "elapsed_ms": 320,
+      "bytes": 131212,
+      "sha1": "1e2bb072b79a02c0eaa4f0b750374f68326367df",
+      "file": "source.pdf"
+    },
+    "rdfa": {
+      "status_code": 200,
+      "content_type": "application/json; charset=utf-8",
+      "file": "source.rdfa"
+    },
+    "full_text": {
+      "file": "full_text_da.txt",
+      "chars": 6077,
+      "source": "pdf"
+    }
+  },
+  "language": "da",
+  "source_type": "law"
+}

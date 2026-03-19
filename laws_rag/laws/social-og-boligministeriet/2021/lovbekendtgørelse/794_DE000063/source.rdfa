@@ -1,0 +1,507 @@
+[
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2021/794/dan",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:is_realized_by"
+  },
+  {
+    "content": "2021-04-27",
+    "datatype": "xsd:date",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:date_document"
+  },
+  {
+    "content": "2021-05-05",
+    "datatype": "xsd:date",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:date_publication"
+  },
+  {
+    "content": "794",
+    "datatype": "xsd:string",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:number"
+  },
+  {
+    "resource": "http://www.retsinformation.dk/eli/resource/authority/type_document#LBKH",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:type_document"
+  },
+  {
+    "resource": "http://www.retsinformation.dk/eli/resource/authority/passed_by#REG",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:passed_by"
+  },
+  {
+    "resource": "http://www.retsinformation.dk/eli/resource/authority/relevant_for#INDOC",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:relevant_for"
+  },
+  {
+    "content": "Social- og Boligministeriet",
+    "datatype": "xsd:string",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:responsibility_of"
+  },
+  {
+    "resource": "eli:InForce-inForce",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:in_force"
+  },
+  {
+    "content": "A20210079429",
+    "datatype": "xsd:string",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:id_local"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2022/889",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:changed_by"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2023/679",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:changed_by"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2020/144",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:consolidates"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2020/2075",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:consolidates"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2020/2079",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:consolidates"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2004/123",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2010/482",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2017/1699",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2020/2112",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2020/2139",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2020/2114",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2020/2115",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2020/2116",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2020/2117",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2020/2119",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2020/2118",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2021/98",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2005/9177",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2005/9687",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2006/9083",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/mt/2006/112",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2008/9195",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/mt/2008/47",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/mt/2008/80",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/mt/2010/102",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2014/9032",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2014/9101",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2014/9458",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2014/9658",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2014/9835",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2015/9350",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2016/9030",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2016/9885",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2017/9876",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2018/9752",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2019/9804",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2020/9094",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2020/9316",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2020/9631",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2021/9711",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2021/2535",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2022/945",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2022/9633",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2022/1129",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2022/9984",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2023/519",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2023/9705",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2024/9695",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2024/1222",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/retsinfo/2025/9886",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:basis_for"
+  },
+  {
+    "content": "Anitta Hilda Vandman Bugenhagen",
+    "datatype": "xsd:string",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:countersigned_by"
+  },
+  {
+    "typeof": "eli:LegalResource",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "rdf:type"
+  },
+  {
+    "content": "https://retsinformation.dk/{pubMedia}/{year}/{number}",
+    "datatype": "eli:uri_schema",
+    "about": "https://retsinformation.dk/eli/lta/2021/794",
+    "property": "eli:uri_schema"
+  },
+  {
+    "content": "Bekendtgørelse af lov om byfornyelse og udvikling af byer",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2021/794/dan",
+    "property": "eli:title"
+  },
+  {
+    "content": "Byfornyelsesloven",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2021/794/dan",
+    "property": "eli:title_alternative"
+  },
+  {
+    "content": "LBK nr 794 af 27/04/2021",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2021/794/dan",
+    "property": "eli:title_short"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2021/794/dan/xml",
+    "about": "https://retsinformation.dk/eli/lta/2021/794/dan",
+    "property": "eli:is_embodied_by"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2021/794/dan/html",
+    "about": "https://retsinformation.dk/eli/lta/2021/794/dan",
+    "property": "eli:is_embodied_by"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2021/794/dan/pdf",
+    "about": "https://retsinformation.dk/eli/lta/2021/794/dan",
+    "property": "eli:is_embodied_by"
+  },
+  {
+    "resource": "http://publications.europa.eu/resource/authority/language/dan",
+    "about": "https://retsinformation.dk/eli/lta/2021/794/dan",
+    "property": "eli:language"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2021/794",
+    "about": "https://retsinformation.dk/eli/lta/2021/794/dan",
+    "property": "eli:realizes"
+  },
+  {
+    "typeof": "eli:LegalExpression",
+    "about": "https://retsinformation.dk/eli/lta/2021/794/dan",
+    "property": "rdf:type"
+  },
+  {
+    "content": "https://retsinformation.dk/{pubMedia}/{year}/{number}/{language}",
+    "datatype": "eli:uri_schema",
+    "about": "https://retsinformation.dk/eli/lta/2021/794/dan",
+    "property": "eli:uri_schema"
+  },
+  {
+    "typeof": "eli:Format",
+    "about": "https://retsinformation.dk/eli/lta/2021/794/dan/xml",
+    "property": "rdf:type"
+  },
+  {
+    "resource": "http://www.iana.org/assignments/media-types/application/xml",
+    "about": "https://retsinformation.dk/eli/lta/2021/794/dan/xml",
+    "property": "eli:media_type"
+  },
+  {
+    "resource": "http://www.iana.org/assignments/media-types/application/xml",
+    "about": "https://retsinformation.dk/eli/lta/2021/794/dan/xml",
+    "property": "eli:format"
+  },
+  {
+    "content": "Retsinformation",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2021/794/dan/xml",
+    "property": "eli:published_in"
+  },
+  {
+    "content": "Civilstyrelsen",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2021/794/dan/xml",
+    "property": "eli:publisher"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2021/794/dan",
+    "about": "https://retsinformation.dk/eli/lta/2021/794/dan/xml",
+    "property": "eli:embodies"
+  },
+  {
+    "resource": "eli:LegalValue-official",
+    "about": "https://retsinformation.dk/eli/lta/2021/794/dan/xml",
+    "property": "eli:legal_value"
+  },
+  {
+    "content": "https://retsinformation.dk/{pubMedia}/{year}/{number}/{language}/{format}",
+    "datatype": "eli:uri_schema",
+    "about": "https://retsinformation.dk/eli/lta/2021/794/dan/xml",
+    "property": "eli:uri_schema"
+  },
+  {
+    "typeof": "eli:Format",
+    "about": "https://retsinformation.dk/eli/lta/2021/794/dan/html",
+    "property": "rdf:type"
+  },
+  {
+    "resource": "http://www.iana.org/assignments/media-types/text/html",
+    "about": "https://retsinformation.dk/eli/lta/2021/794/dan/html",
+    "property": "eli:media_type"
+  },
+  {
+    "resource": "http://www.iana.org/assignments/media-types/text/html",
+    "about": "https://retsinformation.dk/eli/lta/2021/794/dan/html",
+    "property": "eli:format"
+  },
+  {
+    "content": "Retsinformation",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2021/794/dan/html",
+    "property": "eli:published_in"
+  },
+  {
+    "content": "Civilstyrelsen",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2021/794/dan/html",
+    "property": "eli:publisher"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2021/794/dan",
+    "about": "https://retsinformation.dk/eli/lta/2021/794/dan/html",
+    "property": "eli:embodies"
+  },
+  {
+    "resource": "eli:LegalValue-official",
+    "about": "https://retsinformation.dk/eli/lta/2021/794/dan/html",
+    "property": "eli:legal_value"
+  },
+  {
+    "content": "https://retsinformation.dk/{pubMedia}/{year}/{number}/{language}/{format}",
+    "datatype": "eli:uri_schema",
+    "about": "https://retsinformation.dk/eli/lta/2021/794/dan/html",
+    "property": "eli:uri_schema"
+  },
+  {
+    "typeof": "eli:Format",
+    "about": "https://retsinformation.dk/eli/lta/2021/794/dan/pdf",
+    "property": "rdf:type"
+  },
+  {
+    "resource": "http://www.iana.org/assignments/media-types/application/pdf",
+    "about": "https://retsinformation.dk/eli/lta/2021/794/dan/pdf",
+    "property": "eli:media_type"
+  },
+  {
+    "resource": "http://www.iana.org/assignments/media-types/application/pdf;type=signed",
+    "about": "https://retsinformation.dk/eli/lta/2021/794/dan/pdf",
+    "property": "eli:format"
+  },
+  {
+    "content": "Retsinformation",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2021/794/dan/pdf",
+    "property": "eli:published_in"
+  },
+  {
+    "content": "Civilstyrelsen",
+    "datatype": "rdfs:literal",
+    "about": "https://retsinformation.dk/eli/lta/2021/794/dan/pdf",
+    "property": "eli:publisher"
+  },
+  {
+    "resource": "https://retsinformation.dk/eli/lta/2021/794/dan",
+    "about": "https://retsinformation.dk/eli/lta/2021/794/dan/pdf",
+    "property": "eli:embodies"
+  },
+  {
+    "resource": "eli:LegalValue-definitive",
+    "about": "https://retsinformation.dk/eli/lta/2021/794/dan/pdf",
+    "property": "eli:legal_value"
+  },
+  {
+    "content": "https://retsinformation.dk/{pubMedia}/{year}/{number}/{language}/{format}",
+    "datatype": "eli:uri_schema",
+    "about": "https://retsinformation.dk/eli/lta/2021/794/dan/pdf",
+    "property": "eli:uri_schema"
+  }
+]

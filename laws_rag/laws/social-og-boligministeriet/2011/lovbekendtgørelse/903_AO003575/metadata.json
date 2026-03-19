@@ -1,0 +1,75 @@
+{
+  "csv_row": {
+    "Rank": "A",
+    "DokumentType": "Lovbekendtgørelse",
+    "Titel": "Bekendtgørelse af lov om boligbyggeri",
+    "PopulærTitel": "Boligbyggeriloven",
+    "Ressort": "Social- og Boligministeriet",
+    "AdministrerendeMyndighed": "",
+    "JournalNummer": "Socialmin., j.nr. 2011-4871",
+    "Nummer": "903",
+    "År": "2011",
+    "DokumentId": "AO003575",
+    "ACCN": "A20110090329",
+    "Publiceringsmedie": "Lovtidende A",
+    "UndtagetFraOffentliggørelse": "",
+    "GeografiskDækning": "Fremgår af forskriften",
+    "UnderskriftDato": "20110818",
+    "PubliceretTidspunkt": "20110820",
+    "SidstPubliceretTidspunkt": "20110820",
+    "BekendtgørelsesDato": "20110820",
+    "HistoriskDato": "",
+    "Historisk": "False",
+    "RedaktionelNote": "",
+    "OmtryksNote": "",
+    "AlternativeMedierNote": "",
+    "AnfoerINote": "",
+    "HjemmelVedroerer": "",
+    "SenereAendringer": "LOV nr 273 af 19/03/2013,LOV nr 402 af 28/04/2014,LOV nr 628 af 08/06/2016",
+    "ÆndrerI": "",
+    "Tiltræder": "",
+    "EliUrl": "https://retsinformation.dk/eli/lta/2011/903"
+  },
+  "fetched": {
+    "fetched_at_utc": "2026-03-17T11:37:42.764082+00:00",
+    "source_url": "https://retsinformation.dk/eli/lta/2011/903",
+    "original_source_url": "https://retsinformation.dk/eli/lta/2011/903",
+    "candidate_base_urls": [
+      "https://retsinformation.dk/eli/lta/2011/903"
+    ],
+    "pdf_url": "https://retsinformation.dk/eli/lta/2011/903/pdf",
+    "rdfa_url": "https://retsinformation.dk/eli/lta/2011/903.rdfa",
+    "source_domain": "retsinformation.dk",
+    "source_path": "/eli/lta/2011/903",
+    "page_title": "Retsinformation",
+    "html": {
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 313,
+      "bytes": 5245,
+      "sha1": "32a25b0fce3859400bc1fe2ca34efcb16d19d5b9",
+      "file": "source.html"
+    },
+    "pdf": {
+      "available": true,
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "elapsed_ms": 328,
+      "bytes": 135692,
+      "sha1": "3225e2321b81d31b33c7349d7ebd86be9fa9e22c",
+      "file": "source.pdf"
+    },
+    "rdfa": {
+      "status_code": 200,
+      "content_type": "application/json; charset=utf-8",
+      "file": "source.rdfa"
+    },
+    "full_text": {
+      "file": "full_text_da.txt",
+      "chars": 22973,
+      "source": "pdf"
+    }
+  },
+  "language": "da",
+  "source_type": "law"
+}

@@ -1,0 +1,75 @@
+{
+  "csv_row": {
+    "Rank": "A",
+    "DokumentType": "Lovbekendtgørelse",
+    "Titel": "Bekendtgørelse af lov om ægtefællers økonomiske forhold",
+    "PopulærTitel": "Ægtefælleloven",
+    "Ressort": "Social- og Boligministeriet",
+    "AdministrerendeMyndighed": "",
+    "JournalNummer": "Social- og Indenrigsmin., j.nr. 2019-2848",
+    "Nummer": "774",
+    "År": "2019",
+    "DokumentId": "CY000048",
+    "ACCN": "A20190077429",
+    "Publiceringsmedie": "Lovtidende A",
+    "UndtagetFraOffentliggørelse": "",
+    "GeografiskDækning": "Fremgår af forskriften",
+    "UnderskriftDato": "20190807",
+    "PubliceretTidspunkt": "20190809",
+    "SidstPubliceretTidspunkt": "20190809",
+    "BekendtgørelsesDato": "20190809",
+    "HistoriskDato": "",
+    "Historisk": "False",
+    "RedaktionelNote": "",
+    "OmtryksNote": "",
+    "AlternativeMedierNote": "",
+    "AnfoerINote": "",
+    "HjemmelVedroerer": "",
+    "SenereAendringer": "LOV nr 962 af 26/06/2020,LOV nr 1687 af 30/12/2024,LOV nr 469 af 14/05/2025",
+    "ÆndrerI": "",
+    "Tiltræder": "",
+    "EliUrl": "https://retsinformation.dk/eli/lta/2019/774"
+  },
+  "fetched": {
+    "fetched_at_utc": "2026-03-17T11:37:30.734281+00:00",
+    "source_url": "https://retsinformation.dk/eli/lta/2019/774",
+    "original_source_url": "https://retsinformation.dk/eli/lta/2019/774",
+    "candidate_base_urls": [
+      "https://retsinformation.dk/eli/lta/2019/774"
+    ],
+    "pdf_url": "https://retsinformation.dk/eli/lta/2019/774/pdf",
+    "rdfa_url": "https://retsinformation.dk/eli/lta/2019/774.rdfa",
+    "source_domain": "retsinformation.dk",
+    "source_path": "/eli/lta/2019/774",
+    "page_title": "Retsinformation",
+    "html": {
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 250,
+      "bytes": 5285,
+      "sha1": "35f6b7f986e2bac18c1a9e7d6ac1d23b7f30649e",
+      "file": "source.html"
+    },
+    "pdf": {
+      "available": true,
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "elapsed_ms": 295,
+      "bytes": 124197,
+      "sha1": "c017811f1793326fb726cda9c3044f08f0d8a20d",
+      "file": "source.pdf"
+    },
+    "rdfa": {
+      "status_code": 200,
+      "content_type": "application/json; charset=utf-8",
+      "file": "source.rdfa"
+    },
+    "full_text": {
+      "file": "full_text_da.txt",
+      "chars": 47926,
+      "source": "pdf"
+    }
+  },
+  "language": "da",
+  "source_type": "law"
+}

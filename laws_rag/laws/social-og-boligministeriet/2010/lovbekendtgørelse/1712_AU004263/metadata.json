@@ -1,0 +1,75 @@
+{
+  "csv_row": {
+    "Rank": "A",
+    "DokumentType": "Lovbekendtgørelse",
+    "Titel": "Bekendtgørelse af lov om statens byggevirksomhed m.v.",
+    "PopulærTitel": "",
+    "Ressort": "Social- og Boligministeriet",
+    "AdministrerendeMyndighed": "Økonomi- og Erhvervsministeriet",
+    "JournalNummer": "Økonomi- og Erhvervsmin.,\\nErhvervs- og Byggestyrelsen, j.nr. 10/20606",
+    "Nummer": "1712",
+    "År": "2010",
+    "DokumentId": "AU004263",
+    "ACCN": "A20100171229",
+    "Publiceringsmedie": "Lovtidende A",
+    "UndtagetFraOffentliggørelse": "",
+    "GeografiskDækning": "Fremgår af forskriften",
+    "UnderskriftDato": "20101216",
+    "PubliceretTidspunkt": "20110104",
+    "SidstPubliceretTidspunkt": "20110330",
+    "BekendtgørelsesDato": "20110104",
+    "HistoriskDato": "",
+    "Historisk": "False",
+    "RedaktionelNote": "",
+    "OmtryksNote": "Bekendtgørelse nr. 1712 af 16. december 2010 af lov om statens byggevirksomhed er omtrykt den 30. marts 2011. &#x0D;\n&#x0D;\nTitlen er rettet fra »Bekendtgørelse af lov om statens byggevirksomhed« til: »Bekendtgørelse af lov om statens byggevirksomhed m.v.«, da dette er lovens titel.&#x0D;\n&#x0D;\nI indledningen er »§ 1, nr. 1, i lov nr. 413 af 1. juni 2005« rettet til: »§ 2, stk. 1, i lov nr. 413 af 1. juni 2005«, da ikrafttræden af lov nr. 413 af 1. juni 2005 er fastsat her.&#x0D;\n&#x0D;\nI § 4, stk. 2 og 3, og § 5, stk. 1 og 2, er »Økonomi- og Erhvervsministeren« rettet til: »Finansministeren«, og i § 6, stk. 1 og 2, og § 8, er »Økonomi- og Erhvervsministeren« rettet til: »Boligministeren«, som angivet i ny note 1. &#x0D;\n&#x0D;\nNote 1 og 2 bliver herefter note 2 og 3.",
+    "AlternativeMedierNote": "",
+    "AnfoerINote": "",
+    "HjemmelVedroerer": "",
+    "SenereAendringer": "LOV nr 623 af 14/06/2011",
+    "ÆndrerI": "",
+    "Tiltræder": "",
+    "EliUrl": "https://retsinformation.dk/eli/lta/2010/1712"
+  },
+  "fetched": {
+    "fetched_at_utc": "2026-03-17T11:37:43.792392+00:00",
+    "source_url": "https://retsinformation.dk/eli/lta/2010/1712",
+    "original_source_url": "https://retsinformation.dk/eli/lta/2010/1712",
+    "candidate_base_urls": [
+      "https://retsinformation.dk/eli/lta/2010/1712"
+    ],
+    "pdf_url": "https://retsinformation.dk/eli/lta/2010/1712/pdf",
+    "rdfa_url": "https://retsinformation.dk/eli/lta/2010/1712.rdfa",
+    "source_domain": "retsinformation.dk",
+    "source_path": "/eli/lta/2010/1712",
+    "page_title": "Retsinformation",
+    "html": {
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 299,
+      "bytes": 5244,
+      "sha1": "5a61380f63a20ab7278b60af537fad9f7ba8dc84",
+      "file": "source.html"
+    },
+    "pdf": {
+      "available": true,
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "elapsed_ms": 316,
+      "bytes": 123901,
+      "sha1": "0ee96e09f4cb08fff2876bd175d1cb0054bcfd9f",
+      "file": "source.pdf"
+    },
+    "rdfa": {
+      "status_code": 200,
+      "content_type": "application/json; charset=utf-8",
+      "file": "source.rdfa"
+    },
+    "full_text": {
+      "file": "full_text_da.txt",
+      "chars": 5275,
+      "source": "pdf"
+    }
+  },
+  "language": "da",
+  "source_type": "law"
+}

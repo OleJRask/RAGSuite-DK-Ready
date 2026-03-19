@@ -1,0 +1,75 @@
+{
+  "csv_row": {
+    "Rank": "A",
+    "DokumentType": "Lovbekendtgørelse",
+    "Titel": "Bekendtgørelse af lov om almene boliger m.v.",
+    "PopulærTitel": "Almenboligloven",
+    "Ressort": "Social- og Boligministeriet",
+    "AdministrerendeMyndighed": "Social- og Boligstyrelsen",
+    "JournalNummer": "Social- og Boligmin.,\\n Social- og Boligstyrelsen,  j.nr. 2024-13882",
+    "Nummer": "207",
+    "År": "2026",
+    "DokumentId": "DH002780",
+    "ACCN": "A20260020729",
+    "Publiceringsmedie": "Lovtidende A",
+    "UndtagetFraOffentliggørelse": "",
+    "GeografiskDækning": "Fremgår af forskriften",
+    "UnderskriftDato": "20260125",
+    "PubliceretTidspunkt": "20260131",
+    "SidstPubliceretTidspunkt": "20260131",
+    "BekendtgørelsesDato": "20260131",
+    "HistoriskDato": "",
+    "Historisk": "False",
+    "RedaktionelNote": "",
+    "OmtryksNote": "",
+    "AlternativeMedierNote": "",
+    "AnfoerINote": "",
+    "HjemmelVedroerer": "",
+    "SenereAendringer": "",
+    "ÆndrerI": "",
+    "Tiltræder": "",
+    "EliUrl": "https://retsinformation.dk/eli/lta/2026/207"
+  },
+  "fetched": {
+    "fetched_at_utc": "2026-03-17T11:36:57.515681+00:00",
+    "source_url": "https://retsinformation.dk/eli/lta/2026/207",
+    "original_source_url": "https://retsinformation.dk/eli/lta/2026/207",
+    "candidate_base_urls": [
+      "https://retsinformation.dk/eli/lta/2026/207"
+    ],
+    "pdf_url": "https://retsinformation.dk/eli/lta/2026/207/pdf",
+    "rdfa_url": "https://retsinformation.dk/eli/lta/2026/207.rdfa",
+    "source_domain": "retsinformation.dk",
+    "source_path": "/eli/lta/2026/207",
+    "page_title": "Retsinformation",
+    "html": {
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 254,
+      "bytes": 5250,
+      "sha1": "cc592fb7f79a231d273efe6716d16b655d518117",
+      "file": "source.html"
+    },
+    "pdf": {
+      "available": true,
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "elapsed_ms": 429,
+      "bytes": 735448,
+      "sha1": "f92bfaab8bb8087ea6898c45bb45f3aadba3a211",
+      "file": "source.pdf"
+    },
+    "rdfa": {
+      "status_code": 200,
+      "content_type": "application/json; charset=utf-8",
+      "file": "source.rdfa"
+    },
+    "full_text": {
+      "file": "full_text_da.txt",
+      "chars": 341369,
+      "source": "pdf"
+    }
+  },
+  "language": "da",
+  "source_type": "law"
+}

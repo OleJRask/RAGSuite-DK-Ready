@@ -1,0 +1,75 @@
+{
+  "csv_row": {
+    "Rank": "A",
+    "DokumentType": "Lovbekendtgørelse",
+    "Titel": "Bekendtgørelse af lov om statsgaranti til lån til forsøgsbyggeri",
+    "PopulærTitel": "",
+    "Ressort": "Social- og Boligministeriet",
+    "AdministrerendeMyndighed": "Økonomi- og Erhvervsministeriet",
+    "JournalNummer": "Økonomi- og Erhvervsmin.,\\nErhvervs- og Byggestyrelsen, j.nr. 10/20605",
+    "Nummer": "1711",
+    "År": "2010",
+    "DokumentId": "AU004259",
+    "ACCN": "A20100171129",
+    "Publiceringsmedie": "Lovtidende A",
+    "UndtagetFraOffentliggørelse": "",
+    "GeografiskDækning": "Fremgår af forskriften",
+    "UnderskriftDato": "20101216",
+    "PubliceretTidspunkt": "20110104",
+    "SidstPubliceretTidspunkt": "20110104",
+    "BekendtgørelsesDato": "20110104",
+    "HistoriskDato": "",
+    "Historisk": "False",
+    "RedaktionelNote": "",
+    "OmtryksNote": "",
+    "AlternativeMedierNote": "",
+    "AnfoerINote": "",
+    "HjemmelVedroerer": "",
+    "SenereAendringer": "",
+    "ÆndrerI": "",
+    "Tiltræder": "",
+    "EliUrl": "https://retsinformation.dk/eli/lta/2010/1711"
+  },
+  "fetched": {
+    "fetched_at_utc": "2026-03-17T11:37:44.757377+00:00",
+    "source_url": "https://retsinformation.dk/eli/lta/2010/1711",
+    "original_source_url": "https://retsinformation.dk/eli/lta/2010/1711",
+    "candidate_base_urls": [
+      "https://retsinformation.dk/eli/lta/2010/1711"
+    ],
+    "pdf_url": "https://retsinformation.dk/eli/lta/2010/1711/pdf",
+    "rdfa_url": "https://retsinformation.dk/eli/lta/2010/1711.rdfa",
+    "source_domain": "retsinformation.dk",
+    "source_path": "/eli/lta/2010/1711",
+    "page_title": "Retsinformation",
+    "html": {
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 315,
+      "bytes": 5265,
+      "sha1": "fb21f0efec62cf0280a4d82ba631e5403ceb4278",
+      "file": "source.html"
+    },
+    "pdf": {
+      "available": true,
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "elapsed_ms": 309,
+      "bytes": 121092,
+      "sha1": "53c215d3f1a9993b770f8a096e397410e6d3d973",
+      "file": "source.pdf"
+    },
+    "rdfa": {
+      "status_code": 200,
+      "content_type": "application/json; charset=utf-8",
+      "file": "source.rdfa"
+    },
+    "full_text": {
+      "file": "full_text_da.txt",
+      "chars": 5672,
+      "source": "pdf"
+    }
+  },
+  "language": "da",
+  "source_type": "law"
+}

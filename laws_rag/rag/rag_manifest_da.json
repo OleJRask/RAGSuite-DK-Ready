@@ -1,0 +1,22 @@
+{
+  "generated_at_utc": "2026-03-18T13:07:57.693149+00:00",
+  "language": "da",
+  "documents": 0,
+  "chunks": 0,
+  "metadata_index_file": "metadata_index_da.json",
+  "avg_chunks_per_document": 0,
+  "chunk_size": 1600,
+  "chunk_overlap": 260,
+  "min_chunk_size": 220,
+  "facets": {
+    "language": [
+      "da"
+    ],
+    "year": [],
+    "document_type": [],
+    "ressort": [],
+    "authority": [],
+    "historical": [],
+    "geo": []
+  }
+}

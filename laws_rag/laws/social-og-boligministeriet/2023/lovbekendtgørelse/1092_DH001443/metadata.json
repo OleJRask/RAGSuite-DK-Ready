@@ -1,0 +1,75 @@
+{
+  "csv_row": {
+    "Rank": "A",
+    "DokumentType": "Lovbekendtgørelse",
+    "Titel": "Bekendtgørelse af lov om opkrævning af underholdsbidrag",
+    "PopulærTitel": "Bidragsopkrævningsloven",
+    "Ressort": "Social- og Boligministeriet",
+    "AdministrerendeMyndighed": "",
+    "JournalNummer": "Social-, Bolig - og Ældremin., j.nr.  2022-6086",
+    "Nummer": "1092",
+    "År": "2023",
+    "DokumentId": "DH001443",
+    "ACCN": "A20230109229",
+    "Publiceringsmedie": "Lovtidende A",
+    "UndtagetFraOffentliggørelse": "",
+    "GeografiskDækning": "Fremgår af forskriften",
+    "UnderskriftDato": "20230815",
+    "PubliceretTidspunkt": "20230819",
+    "SidstPubliceretTidspunkt": "20230819",
+    "BekendtgørelsesDato": "20230819",
+    "HistoriskDato": "",
+    "Historisk": "False",
+    "RedaktionelNote": "",
+    "OmtryksNote": "",
+    "AlternativeMedierNote": "",
+    "AnfoerINote": "",
+    "HjemmelVedroerer": "",
+    "SenereAendringer": "LOV nr 680 af 11/06/2024,LOV nr 469 af 14/05/2025",
+    "ÆndrerI": "",
+    "Tiltræder": "",
+    "EliUrl": "https://retsinformation.dk/eli/lta/2023/1092"
+  },
+  "fetched": {
+    "fetched_at_utc": "2026-03-17T11:37:11.089216+00:00",
+    "source_url": "https://retsinformation.dk/eli/lta/2023/1092",
+    "original_source_url": "https://retsinformation.dk/eli/lta/2023/1092",
+    "candidate_base_urls": [
+      "https://retsinformation.dk/eli/lta/2023/1092"
+    ],
+    "pdf_url": "https://retsinformation.dk/eli/lta/2023/1092/pdf",
+    "rdfa_url": "https://retsinformation.dk/eli/lta/2023/1092.rdfa",
+    "source_domain": "retsinformation.dk",
+    "source_path": "/eli/lta/2023/1092",
+    "page_title": "Retsinformation",
+    "html": {
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 273,
+      "bytes": 5282,
+      "sha1": "eb3ba5cc9e6941b32edb70535678d73cf55eff93",
+      "file": "source.html"
+    },
+    "pdf": {
+      "available": true,
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "elapsed_ms": 300,
+      "bytes": 154464,
+      "sha1": "ab9fb37e98f8b6e36d946da6089cfe308a59951d",
+      "file": "source.pdf"
+    },
+    "rdfa": {
+      "status_code": 200,
+      "content_type": "application/json; charset=utf-8",
+      "file": "source.rdfa"
+    },
+    "full_text": {
+      "file": "full_text_da.txt",
+      "chars": 13040,
+      "source": "pdf"
+    }
+  },
+  "language": "da",
+  "source_type": "law"
+}

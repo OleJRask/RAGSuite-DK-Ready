@@ -1,0 +1,75 @@
+{
+  "csv_row": {
+    "Rank": "A",
+    "DokumentType": "Lov",
+    "Titel": "Lov om Haagerkonventionen af 2007",
+    "PopulærTitel": "",
+    "Ressort": "Social- og Boligministeriet",
+    "AdministrerendeMyndighed": "",
+    "JournalNummer": "Børne- og Socialmin., j.nr. 2016-2480",
+    "Nummer": "275",
+    "År": "2017",
+    "DokumentId": "CT000111",
+    "ACCN": "A20170027530",
+    "Publiceringsmedie": "Lovtidende A",
+    "UndtagetFraOffentliggørelse": "",
+    "GeografiskDækning": "Fremgår af forskriften",
+    "UnderskriftDato": "20170327",
+    "PubliceretTidspunkt": "20170328",
+    "SidstPubliceretTidspunkt": "20170328",
+    "BekendtgørelsesDato": "20170328",
+    "HistoriskDato": "",
+    "Historisk": "False",
+    "RedaktionelNote": "",
+    "OmtryksNote": "",
+    "AlternativeMedierNote": "",
+    "AnfoerINote": "",
+    "HjemmelVedroerer": "",
+    "SenereAendringer": "LOV nr 1711 af 27/12/2018,LOV nr 469 af 14/05/2025",
+    "ÆndrerI": "",
+    "Tiltræder": "",
+    "EliUrl": "https://retsinformation.dk/eli/lta/2017/275"
+  },
+  "fetched": {
+    "fetched_at_utc": "2026-03-17T11:37:37.667256+00:00",
+    "source_url": "https://retsinformation.dk/eli/lta/2017/275",
+    "original_source_url": "https://retsinformation.dk/eli/lta/2017/275",
+    "candidate_base_urls": [
+      "https://retsinformation.dk/eli/lta/2017/275"
+    ],
+    "pdf_url": "https://retsinformation.dk/eli/lta/2017/275/pdf",
+    "rdfa_url": "https://retsinformation.dk/eli/lta/2017/275.rdfa",
+    "source_domain": "retsinformation.dk",
+    "source_path": "/eli/lta/2017/275",
+    "page_title": "Retsinformation",
+    "html": {
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 257,
+      "bytes": 5216,
+      "sha1": "7a090430fab8d3e7a4fcd6cc0182115474f86ced",
+      "file": "source.html"
+    },
+    "pdf": {
+      "available": true,
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "elapsed_ms": 323,
+      "bytes": 193157,
+      "sha1": "0e8c30d2022039932a61cdba1185f4973f870071",
+      "file": "source.pdf"
+    },
+    "rdfa": {
+      "status_code": 200,
+      "content_type": "application/json; charset=utf-8",
+      "file": "source.rdfa"
+    },
+    "full_text": {
+      "file": "full_text_da.txt",
+      "chars": 90679,
+      "source": "pdf"
+    }
+  },
+  "language": "da",
+  "source_type": "law"
+}

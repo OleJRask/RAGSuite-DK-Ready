@@ -1,0 +1,75 @@
+{
+  "csv_row": {
+    "Rank": "A",
+    "DokumentType": "Lovbekendtgørelse",
+    "Titel": "Bekendtgørelse af byggeloven",
+    "PopulærTitel": "Byggeloven",
+    "Ressort": "Social- og Boligministeriet",
+    "AdministrerendeMyndighed": "",
+    "JournalNummer": "Transport- og Bygningsmin., j.nr. 2016-2943",
+    "Nummer": "1178",
+    "År": "2016",
+    "DokumentId": "CH000275",
+    "ACCN": "A20160117829",
+    "Publiceringsmedie": "Lovtidende A",
+    "UndtagetFraOffentliggørelse": "",
+    "GeografiskDækning": "Fremgår af forskriften",
+    "UnderskriftDato": "20160923",
+    "PubliceretTidspunkt": "20160927",
+    "SidstPubliceretTidspunkt": "20200715",
+    "BekendtgørelsesDato": "20160927",
+    "HistoriskDato": "",
+    "Historisk": "False",
+    "RedaktionelNote": "",
+    "OmtryksNote": "",
+    "AlternativeMedierNote": "",
+    "AnfoerINote": "",
+    "HjemmelVedroerer": "",
+    "SenereAendringer": "LOV nr 734 af 08/06/2018,LOV nr 1711 af 27/12/2018,LOV nr 368 af 09/04/2019,LOV nr 1590 af 27/12/2019,LOV nr 2080 af 21/12/2020,LOV nr 2079 af 21/12/2020,LOV nr 2156 af 27/11/2021,LOV nr 679 af 03/06/2023,LOV nr 1560 af 12/12/2023,LOV nr 412 af 23/04/2024",
+    "ÆndrerI": "",
+    "Tiltræder": "",
+    "EliUrl": "https://retsinformation.dk/eli/lta/2016/1178"
+  },
+  "fetched": {
+    "fetched_at_utc": "2026-03-17T11:37:39.014503+00:00",
+    "source_url": "https://retsinformation.dk/eli/lta/2016/1178",
+    "original_source_url": "https://retsinformation.dk/eli/lta/2016/1178",
+    "candidate_base_urls": [
+      "https://retsinformation.dk/eli/lta/2016/1178"
+    ],
+    "pdf_url": "https://retsinformation.dk/eli/lta/2016/1178/pdf",
+    "rdfa_url": "https://retsinformation.dk/eli/lta/2016/1178.rdfa",
+    "source_domain": "retsinformation.dk",
+    "source_path": "/eli/lta/2016/1178",
+    "page_title": "Retsinformation",
+    "html": {
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 251,
+      "bytes": 5232,
+      "sha1": "6c8d13d8e39b1cb13d59fd1891e8fab1e4bd7773",
+      "file": "source.html"
+    },
+    "pdf": {
+      "available": true,
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "elapsed_ms": 343,
+      "bytes": 134271,
+      "sha1": "d32499f6a0a28beb3a5138d83704f689f175652d",
+      "file": "source.pdf"
+    },
+    "rdfa": {
+      "status_code": 200,
+      "content_type": "application/json; charset=utf-8",
+      "file": "source.rdfa"
+    },
+    "full_text": {
+      "file": "full_text_da.txt",
+      "chars": 65278,
+      "source": "pdf"
+    }
+  },
+  "language": "da",
+  "source_type": "law"
+}

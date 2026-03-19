@@ -1,0 +1,75 @@
+{
+  "csv_row": {
+    "Rank": "A",
+    "DokumentType": "Lov",
+    "Titel": "Lov om leje",
+    "PopulærTitel": "Lejeloven",
+    "Ressort": "Social- og Boligministeriet",
+    "AdministrerendeMyndighed": "",
+    "JournalNummer": "Indenrigs- og Boligmin., j.nr. 2021-2261",
+    "Nummer": "341",
+    "År": "2022",
+    "DokumentId": "DE000219",
+    "ACCN": "A20220034130",
+    "Publiceringsmedie": "Lovtidende A",
+    "UndtagetFraOffentliggørelse": "",
+    "GeografiskDækning": "Fremgår af forskriften",
+    "UnderskriftDato": "20220322",
+    "PubliceretTidspunkt": "20220323",
+    "SidstPubliceretTidspunkt": "20230217",
+    "BekendtgørelsesDato": "20220323",
+    "HistoriskDato": "",
+    "Historisk": "False",
+    "RedaktionelNote": "",
+    "OmtryksNote": "",
+    "AlternativeMedierNote": "",
+    "AnfoerINote": "",
+    "HjemmelVedroerer": "",
+    "SenereAendringer": "LOV nr 1311 af 27/09/2022,LOV nr 482 af 12/05/2023,LOV nr 753 af 13/06/2023,LOV nr 1790 af 28/12/2023,LOV nr 1793 af 28/12/2023,LOV nr 1641 af 16/12/2025,LOV nr 263 af 11/02/2026",
+    "ÆndrerI": "LBK nr 927 af 04/09/2019,LBK nr 929 af 04/09/2019",
+    "Tiltræder": "",
+    "EliUrl": "https://retsinformation.dk/eli/lta/2022/341"
+  },
+  "fetched": {
+    "fetched_at_utc": "2026-03-17T11:37:19.753651+00:00",
+    "source_url": "https://retsinformation.dk/eli/lta/2022/341",
+    "original_source_url": "https://retsinformation.dk/eli/lta/2022/341",
+    "candidate_base_urls": [
+      "https://retsinformation.dk/eli/lta/2022/341"
+    ],
+    "pdf_url": "https://retsinformation.dk/eli/lta/2022/341/pdf",
+    "rdfa_url": "https://retsinformation.dk/eli/lta/2022/341.rdfa",
+    "source_domain": "retsinformation.dk",
+    "source_path": "/eli/lta/2022/341",
+    "page_title": "Retsinformation",
+    "html": {
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 310,
+      "bytes": 5206,
+      "sha1": "3f6b0372e7c2dd78edc8ffa337a8e1968de39813",
+      "file": "source.html"
+    },
+    "pdf": {
+      "available": true,
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "elapsed_ms": 390,
+      "bytes": 521025,
+      "sha1": "856545427a21a0cc8c55a07543adce36d5bb0f84",
+      "file": "source.pdf"
+    },
+    "rdfa": {
+      "status_code": 200,
+      "content_type": "application/json; charset=utf-8",
+      "file": "source.rdfa"
+    },
+    "full_text": {
+      "file": "full_text_da.txt",
+      "chars": 186852,
+      "source": "pdf"
+    }
+  },
+  "language": "da",
+  "source_type": "law"
+}

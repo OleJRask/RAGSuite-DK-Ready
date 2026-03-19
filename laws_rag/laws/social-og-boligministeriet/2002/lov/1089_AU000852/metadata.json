@@ -1,0 +1,75 @@
+{
+  "csv_row": {
+    "Rank": "A",
+    "DokumentType": "Lov",
+    "Titel": "Lov om støttede private ungdomsboliger",
+    "PopulærTitel": "Ungdomsboligloven",
+    "Ressort": "Social- og Boligministeriet",
+    "AdministrerendeMyndighed": "Erhvervs- og Boligstyrelsen",
+    "JournalNummer": "Økomoni- og Erhvervsmin., jnr. 117-17",
+    "Nummer": "1089",
+    "År": "2002",
+    "DokumentId": "AU000852",
+    "ACCN": "A20020108930",
+    "Publiceringsmedie": "Lovtidende A",
+    "UndtagetFraOffentliggørelse": "",
+    "GeografiskDækning": "Fremgår af forskriften",
+    "UnderskriftDato": "20021217",
+    "PubliceretTidspunkt": "20021218",
+    "SidstPubliceretTidspunkt": "20070316",
+    "BekendtgørelsesDato": "20021218",
+    "HistoriskDato": "",
+    "Historisk": "False",
+    "RedaktionelNote": "",
+    "OmtryksNote": "",
+    "AlternativeMedierNote": "",
+    "AnfoerINote": "",
+    "HjemmelVedroerer": "",
+    "SenereAendringer": "DSK nr 9338 af 19/06/2003,LOV nr 344 af 22/03/2022",
+    "ÆndrerI": "LBK nr 629 af 29/06/2001,LBK nr 791 af 17/09/2002",
+    "Tiltræder": "",
+    "EliUrl": "https://retsinformation.dk/eli/lta/2002/1089"
+  },
+  "fetched": {
+    "fetched_at_utc": "2026-03-17T11:38:07.399605+00:00",
+    "source_url": "https://retsinformation.dk/eli/lta/2002/1089",
+    "original_source_url": "https://retsinformation.dk/eli/lta/2002/1089",
+    "candidate_base_urls": [
+      "https://retsinformation.dk/eli/lta/2002/1089"
+    ],
+    "pdf_url": "",
+    "rdfa_url": "https://retsinformation.dk/eli/lta/2002/1089.rdfa",
+    "source_domain": "retsinformation.dk",
+    "source_path": "/eli/lta/2002/1089",
+    "page_title": "Retsinformation",
+    "html": {
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 293,
+      "bytes": 5249,
+      "sha1": "36cfafdfa7c166daea72f6c43965a550f168ffe5",
+      "file": "source.html"
+    },
+    "pdf": {
+      "available": false,
+      "status_code": null,
+      "content_type": "",
+      "elapsed_ms": null,
+      "bytes": 0,
+      "sha1": "",
+      "file": null
+    },
+    "rdfa": {
+      "status_code": 200,
+      "content_type": "application/json; charset=utf-8",
+      "file": "source.rdfa"
+    },
+    "full_text": {
+      "file": "full_text_da.txt",
+      "chars": 12617,
+      "source": "playwright"
+    }
+  },
+  "language": "da",
+  "source_type": "law"
+}

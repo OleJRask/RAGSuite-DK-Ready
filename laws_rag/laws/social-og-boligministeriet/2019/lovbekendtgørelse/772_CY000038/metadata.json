@@ -1,0 +1,75 @@
+{
+  "csv_row": {
+    "Rank": "A",
+    "DokumentType": "Lovbekendtgørelse",
+    "Titel": "Bekendtgørelse af børneloven",
+    "PopulærTitel": "Børneloven",
+    "Ressort": "Social- og Boligministeriet",
+    "AdministrerendeMyndighed": "",
+    "JournalNummer": "Social- og Indenrigsmin., j.nr. 2019-2848",
+    "Nummer": "772",
+    "År": "2019",
+    "DokumentId": "CY000038",
+    "ACCN": "A20190077229",
+    "Publiceringsmedie": "Lovtidende A",
+    "UndtagetFraOffentliggørelse": "",
+    "GeografiskDækning": "Fremgår af forskriften",
+    "UnderskriftDato": "20190807",
+    "PubliceretTidspunkt": "20190809",
+    "SidstPubliceretTidspunkt": "20190809",
+    "BekendtgørelsesDato": "20190809",
+    "HistoriskDato": "",
+    "Historisk": "False",
+    "RedaktionelNote": "",
+    "OmtryksNote": "",
+    "AlternativeMedierNote": "",
+    "AnfoerINote": "",
+    "HjemmelVedroerer": "",
+    "SenereAendringer": "LOV nr 962 af 26/06/2020,LOV nr 227 af 15/02/2022,LOV nr 1687 af 30/12/2024,LOV nr 469 af 14/05/2025",
+    "ÆndrerI": "",
+    "Tiltræder": "",
+    "EliUrl": "https://retsinformation.dk/eli/lta/2019/772"
+  },
+  "fetched": {
+    "fetched_at_utc": "2026-03-17T11:37:33.840828+00:00",
+    "source_url": "https://retsinformation.dk/eli/lta/2019/772",
+    "original_source_url": "https://retsinformation.dk/eli/lta/2019/772",
+    "candidate_base_urls": [
+      "https://retsinformation.dk/eli/lta/2019/772"
+    ],
+    "pdf_url": "https://retsinformation.dk/eli/lta/2019/772/pdf",
+    "rdfa_url": "https://retsinformation.dk/eli/lta/2019/772.rdfa",
+    "source_domain": "retsinformation.dk",
+    "source_path": "/eli/lta/2019/772",
+    "page_title": "Retsinformation",
+    "html": {
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 1513,
+      "bytes": 5239,
+      "sha1": "cb9e0e2be4de0fcb812e4e933f80546dfd51f410",
+      "file": "source.html"
+    },
+    "pdf": {
+      "available": true,
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "elapsed_ms": 280,
+      "bytes": 109402,
+      "sha1": "e39df93285819b433ad829664d2580a123f63dd1",
+      "file": "source.pdf"
+    },
+    "rdfa": {
+      "status_code": 200,
+      "content_type": "application/json; charset=utf-8",
+      "file": "source.rdfa"
+    },
+    "full_text": {
+      "file": "full_text_da.txt",
+      "chars": 31552,
+      "source": "pdf"
+    }
+  },
+  "language": "da",
+  "source_type": "law"
+}

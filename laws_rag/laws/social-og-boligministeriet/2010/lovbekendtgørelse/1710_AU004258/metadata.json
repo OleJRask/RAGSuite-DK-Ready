@@ -1,0 +1,75 @@
+{
+  "csv_row": {
+    "Rank": "A",
+    "DokumentType": "Lovbekendtgørelse",
+    "Titel": "Bekendtgørelse af lov om brandsikring af ældre beboelsesbygninger m.v.",
+    "PopulærTitel": "",
+    "Ressort": "Social- og Boligministeriet",
+    "AdministrerendeMyndighed": "Økonomi- og Erhvervsministeriet",
+    "JournalNummer": "Økonomi- og Erhvervsmin.,\\nErhvervs- og Byggestyrelsen, j.nr. 10/19444",
+    "Nummer": "1710",
+    "År": "2010",
+    "DokumentId": "AU004258",
+    "ACCN": "A20100171029",
+    "Publiceringsmedie": "Lovtidende A",
+    "UndtagetFraOffentliggørelse": "",
+    "GeografiskDækning": "Fremgår af forskriften",
+    "UnderskriftDato": "20101216",
+    "PubliceretTidspunkt": "20110104",
+    "SidstPubliceretTidspunkt": "20110104",
+    "BekendtgørelsesDato": "20110104",
+    "HistoriskDato": "",
+    "Historisk": "False",
+    "RedaktionelNote": "",
+    "OmtryksNote": "",
+    "AlternativeMedierNote": "",
+    "AnfoerINote": "",
+    "HjemmelVedroerer": "",
+    "SenereAendringer": "LOV nr 679 af 03/06/2023",
+    "ÆndrerI": "",
+    "Tiltræder": "",
+    "EliUrl": "https://retsinformation.dk/eli/lta/2010/1710"
+  },
+  "fetched": {
+    "fetched_at_utc": "2026-03-17T11:37:45.687861+00:00",
+    "source_url": "https://retsinformation.dk/eli/lta/2010/1710",
+    "original_source_url": "https://retsinformation.dk/eli/lta/2010/1710",
+    "candidate_base_urls": [
+      "https://retsinformation.dk/eli/lta/2010/1710"
+    ],
+    "pdf_url": "https://retsinformation.dk/eli/lta/2010/1710/pdf",
+    "rdfa_url": "https://retsinformation.dk/eli/lta/2010/1710.rdfa",
+    "source_domain": "retsinformation.dk",
+    "source_path": "/eli/lta/2010/1710",
+    "page_title": "Retsinformation",
+    "html": {
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 252,
+      "bytes": 5266,
+      "sha1": "1b895eb654e8e3151df7867f3b93bd52a9552d6e",
+      "file": "source.html"
+    },
+    "pdf": {
+      "available": true,
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "elapsed_ms": 311,
+      "bytes": 127958,
+      "sha1": "c9ef48dee3d144ef6ef39ad43914c1a45d0a8136",
+      "file": "source.pdf"
+    },
+    "rdfa": {
+      "status_code": 200,
+      "content_type": "application/json; charset=utf-8",
+      "file": "source.rdfa"
+    },
+    "full_text": {
+      "file": "full_text_da.txt",
+      "chars": 16934,
+      "source": "pdf"
+    }
+  },
+  "language": "da",
+  "source_type": "law"
+}

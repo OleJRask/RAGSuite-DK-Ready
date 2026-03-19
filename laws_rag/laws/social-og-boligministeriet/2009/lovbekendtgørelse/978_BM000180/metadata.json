@@ -1,0 +1,75 @@
+{
+  "csv_row": {
+    "Rank": "A",
+    "DokumentType": "Lovbekendtgørelse",
+    "Titel": "Bekendtgørelse af lov om frigørelse for visse tilskudsbestemmelser m.v.",
+    "PopulærTitel": "Frigørelsesloven",
+    "Ressort": "Social- og Boligministeriet",
+    "AdministrerendeMyndighed": "",
+    "JournalNummer": "Indenrigs- og Socialmin., j.nr. 2006-71",
+    "Nummer": "978",
+    "År": "2009",
+    "DokumentId": "BM000180",
+    "ACCN": "A20090097829",
+    "Publiceringsmedie": "Lovtidende A",
+    "UndtagetFraOffentliggørelse": "",
+    "GeografiskDækning": "Fremgår af forskriften",
+    "UnderskriftDato": "20091019",
+    "PubliceretTidspunkt": "20091022",
+    "SidstPubliceretTidspunkt": "20091022",
+    "BekendtgørelsesDato": "20091022",
+    "HistoriskDato": "",
+    "Historisk": "False",
+    "RedaktionelNote": "",
+    "OmtryksNote": "",
+    "AlternativeMedierNote": "",
+    "AnfoerINote": "",
+    "HjemmelVedroerer": "",
+    "SenereAendringer": "",
+    "ÆndrerI": "",
+    "Tiltræder": "",
+    "EliUrl": "https://retsinformation.dk/eli/lta/2009/978"
+  },
+  "fetched": {
+    "fetched_at_utc": "2026-03-17T11:37:47.631497+00:00",
+    "source_url": "https://retsinformation.dk/eli/lta/2009/978",
+    "original_source_url": "https://retsinformation.dk/eli/lta/2009/978",
+    "candidate_base_urls": [
+      "https://retsinformation.dk/eli/lta/2009/978"
+    ],
+    "pdf_url": "https://retsinformation.dk/eli/lta/2009/978/pdf",
+    "rdfa_url": "https://retsinformation.dk/eli/lta/2009/978.rdfa",
+    "source_domain": "retsinformation.dk",
+    "source_path": "/eli/lta/2009/978",
+    "page_title": "Retsinformation",
+    "html": {
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 268,
+      "bytes": 5288,
+      "sha1": "9d42b9803863dbbfb1dfb4abceb15d45de3823fe",
+      "file": "source.html"
+    },
+    "pdf": {
+      "available": true,
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "elapsed_ms": 284,
+      "bytes": 131359,
+      "sha1": "9e8a9a12aaaca07b7cc65c096a32ea3dc946795d",
+      "file": "source.pdf"
+    },
+    "rdfa": {
+      "status_code": 200,
+      "content_type": "application/json; charset=utf-8",
+      "file": "source.rdfa"
+    },
+    "full_text": {
+      "file": "full_text_da.txt",
+      "chars": 7252,
+      "source": "pdf"
+    }
+  },
+  "language": "da",
+  "source_type": "law"
+}

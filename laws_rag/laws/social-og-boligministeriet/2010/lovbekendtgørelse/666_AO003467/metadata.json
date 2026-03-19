@@ -1,0 +1,75 @@
+{
+  "csv_row": {
+    "Rank": "A",
+    "DokumentType": "Lovbekendtgørelse",
+    "Titel": "Bekendtgørelse af lov om boliger for ældre og personer med handicap",
+    "PopulærTitel": "Ældreboligloven",
+    "Ressort": "Social- og Boligministeriet",
+    "AdministrerendeMyndighed": "",
+    "JournalNummer": "Socialmin., j.nr. 2006-71",
+    "Nummer": "666",
+    "År": "2010",
+    "DokumentId": "AO003467",
+    "ACCN": "A20100066629",
+    "Publiceringsmedie": "Lovtidende A",
+    "UndtagetFraOffentliggørelse": "",
+    "GeografiskDækning": "Fremgår af forskriften",
+    "UnderskriftDato": "20100617",
+    "PubliceretTidspunkt": "20100622",
+    "SidstPubliceretTidspunkt": "20100622",
+    "BekendtgørelsesDato": "20100622",
+    "HistoriskDato": "",
+    "Historisk": "False",
+    "RedaktionelNote": "",
+    "OmtryksNote": "",
+    "AlternativeMedierNote": "",
+    "AnfoerINote": "",
+    "HjemmelVedroerer": "",
+    "SenereAendringer": "LOV nr 493 af 21/05/2013,LOV nr 722 af 25/06/2014,LOV nr 380 af 27/04/2016,LOV nr 628 af 08/06/2016,LOV nr 2189 af 29/12/2020,LOV nr 344 af 22/03/2022",
+    "ÆndrerI": "",
+    "Tiltræder": "",
+    "EliUrl": "https://retsinformation.dk/eli/lta/2010/666"
+  },
+  "fetched": {
+    "fetched_at_utc": "2026-03-17T11:37:46.737640+00:00",
+    "source_url": "https://retsinformation.dk/eli/lta/2010/666",
+    "original_source_url": "https://retsinformation.dk/eli/lta/2010/666",
+    "candidate_base_urls": [
+      "https://retsinformation.dk/eli/lta/2010/666"
+    ],
+    "pdf_url": "https://retsinformation.dk/eli/lta/2010/666/pdf",
+    "rdfa_url": "https://retsinformation.dk/eli/lta/2010/666.rdfa",
+    "source_domain": "retsinformation.dk",
+    "source_path": "/eli/lta/2010/666",
+    "page_title": "Retsinformation",
+    "html": {
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 300,
+      "bytes": 5283,
+      "sha1": "34ed1163e77470d4182e2e2d1468f018d354b951",
+      "file": "source.html"
+    },
+    "pdf": {
+      "available": true,
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "elapsed_ms": 366,
+      "bytes": 128262,
+      "sha1": "947c4394cf77c83ac9d968418abde6e12df77aab",
+      "file": "source.pdf"
+    },
+    "rdfa": {
+      "status_code": 200,
+      "content_type": "application/json; charset=utf-8",
+      "file": "source.rdfa"
+    },
+    "full_text": {
+      "file": "full_text_da.txt",
+      "chars": 16446,
+      "source": "pdf"
+    }
+  },
+  "language": "da",
+  "source_type": "law"
+}

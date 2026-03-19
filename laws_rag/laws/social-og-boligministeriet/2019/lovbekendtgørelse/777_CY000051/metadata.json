@@ -1,0 +1,75 @@
+{
+  "csv_row": {
+    "Rank": "A",
+    "DokumentType": "Lovbekendtgørelse",
+    "Titel": "Bekendtgørelse af lov om Haagerbørnebeskyttelseskonventionen",
+    "PopulærTitel": "Haagerbørnebeskyttelseskonventionsloven",
+    "Ressort": "Social- og Boligministeriet",
+    "AdministrerendeMyndighed": "",
+    "JournalNummer": "Social- og Indenrigsmin., j.nr. 2019-2848",
+    "Nummer": "777",
+    "År": "2019",
+    "DokumentId": "CY000051",
+    "ACCN": "A20190077729",
+    "Publiceringsmedie": "Lovtidende A",
+    "UndtagetFraOffentliggørelse": "",
+    "GeografiskDækning": "Fremgår af forskriften",
+    "UnderskriftDato": "20190807",
+    "PubliceretTidspunkt": "20190809",
+    "SidstPubliceretTidspunkt": "20190809",
+    "BekendtgørelsesDato": "20190809",
+    "HistoriskDato": "",
+    "Historisk": "False",
+    "RedaktionelNote": "",
+    "OmtryksNote": "",
+    "AlternativeMedierNote": "",
+    "AnfoerINote": "",
+    "HjemmelVedroerer": "",
+    "SenereAendringer": "LOV nr 469 af 14/05/2025",
+    "ÆndrerI": "",
+    "Tiltræder": "",
+    "EliUrl": "https://retsinformation.dk/eli/lta/2019/777"
+  },
+  "fetched": {
+    "fetched_at_utc": "2026-03-17T11:37:28.816540+00:00",
+    "source_url": "https://retsinformation.dk/eli/lta/2019/777",
+    "original_source_url": "https://retsinformation.dk/eli/lta/2019/777",
+    "candidate_base_urls": [
+      "https://retsinformation.dk/eli/lta/2019/777"
+    ],
+    "pdf_url": "https://retsinformation.dk/eli/lta/2019/777/pdf",
+    "rdfa_url": "https://retsinformation.dk/eli/lta/2019/777.rdfa",
+    "source_domain": "retsinformation.dk",
+    "source_path": "/eli/lta/2019/777",
+    "page_title": "Retsinformation",
+    "html": {
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 316,
+      "bytes": 5300,
+      "sha1": "61928a124f120c9b24dae2c5102e35600f05ff13",
+      "file": "source.html"
+    },
+    "pdf": {
+      "available": true,
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "elapsed_ms": 279,
+      "bytes": 139084,
+      "sha1": "6b512346f4d847376010cff3b30f7ec23c240595",
+      "file": "source.pdf"
+    },
+    "rdfa": {
+      "status_code": 200,
+      "content_type": "application/json; charset=utf-8",
+      "file": "source.rdfa"
+    },
+    "full_text": {
+      "file": "full_text_da.txt",
+      "chars": 45001,
+      "source": "pdf"
+    }
+  },
+  "language": "da",
+  "source_type": "law"
+}

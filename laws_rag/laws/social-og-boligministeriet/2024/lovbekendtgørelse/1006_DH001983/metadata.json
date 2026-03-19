@@ -1,0 +1,75 @@
+{
+  "csv_row": {
+    "Rank": "A",
+    "DokumentType": "Lovbekendtgørelse",
+    "Titel": "Bekendtgørelse af lov om voksenansvar for anbragte børn og unge",
+    "PopulærTitel": "Voksenansvarsloven",
+    "Ressort": "Social- og Boligministeriet",
+    "AdministrerendeMyndighed": "",
+    "JournalNummer": "Social- og Boligmin., j.nr. 2024-6218",
+    "Nummer": "1006",
+    "År": "2024",
+    "DokumentId": "DH001983",
+    "ACCN": "A20240100629",
+    "Publiceringsmedie": "Lovtidende A",
+    "UndtagetFraOffentliggørelse": "",
+    "GeografiskDækning": "Fremgår af forskriften",
+    "UnderskriftDato": "20240830",
+    "PubliceretTidspunkt": "20240903",
+    "SidstPubliceretTidspunkt": "20240903",
+    "BekendtgørelsesDato": "20240903",
+    "HistoriskDato": "",
+    "Historisk": "False",
+    "RedaktionelNote": "",
+    "OmtryksNote": "",
+    "AlternativeMedierNote": "",
+    "AnfoerINote": "",
+    "HjemmelVedroerer": "",
+    "SenereAendringer": "LOV nr 469 af 14/05/2025",
+    "ÆndrerI": "",
+    "Tiltræder": "",
+    "EliUrl": "https://retsinformation.dk/eli/lta/2024/1006"
+  },
+  "fetched": {
+    "fetched_at_utc": "2026-03-17T11:37:06.756373+00:00",
+    "source_url": "https://retsinformation.dk/eli/lta/2024/1006",
+    "original_source_url": "https://retsinformation.dk/eli/lta/2024/1006",
+    "candidate_base_urls": [
+      "https://retsinformation.dk/eli/lta/2024/1006"
+    ],
+    "pdf_url": "https://retsinformation.dk/eli/lta/2024/1006/pdf",
+    "rdfa_url": "https://retsinformation.dk/eli/lta/2024/1006.rdfa",
+    "source_domain": "retsinformation.dk",
+    "source_path": "/eli/lta/2024/1006",
+    "page_title": "Retsinformation",
+    "html": {
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 244,
+      "bytes": 5280,
+      "sha1": "6a11d24d0de7a176afca1593ddf05958744f2d21",
+      "file": "source.html"
+    },
+    "pdf": {
+      "available": true,
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "elapsed_ms": 303,
+      "bytes": 198217,
+      "sha1": "06d5140348e0184d1db7a77158e35f4b95a307ae",
+      "file": "source.pdf"
+    },
+    "rdfa": {
+      "status_code": 200,
+      "content_type": "application/json; charset=utf-8",
+      "file": "source.rdfa"
+    },
+    "full_text": {
+      "file": "full_text_da.txt",
+      "chars": 32790,
+      "source": "pdf"
+    }
+  },
+  "language": "da",
+  "source_type": "law"
+}

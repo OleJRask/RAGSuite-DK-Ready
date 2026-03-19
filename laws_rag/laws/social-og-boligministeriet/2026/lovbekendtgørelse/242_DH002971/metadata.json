@@ -1,0 +1,75 @@
+{
+  "csv_row": {
+    "Rank": "A",
+    "DokumentType": "Lovbekendtgørelse",
+    "Titel": "Bekendtgørelse af lov om socialtilsyn",
+    "PopulærTitel": "Socialtilsynsloven",
+    "Ressort": "Social- og Boligministeriet",
+    "AdministrerendeMyndighed": "",
+    "JournalNummer": "Social- og Boligmin., j.nr. 2022-632",
+    "Nummer": "242",
+    "År": "2026",
+    "DokumentId": "DH002971",
+    "ACCN": "A20260024229",
+    "Publiceringsmedie": "Lovtidende A",
+    "UndtagetFraOffentliggørelse": "",
+    "GeografiskDækning": "Fremgår af forskriften",
+    "UnderskriftDato": "20260130",
+    "PubliceretTidspunkt": "20260205",
+    "SidstPubliceretTidspunkt": "20260205",
+    "BekendtgørelsesDato": "20260205",
+    "HistoriskDato": "",
+    "Historisk": "False",
+    "RedaktionelNote": "",
+    "OmtryksNote": "",
+    "AlternativeMedierNote": "",
+    "AnfoerINote": "",
+    "HjemmelVedroerer": "",
+    "SenereAendringer": "LOV nr 1703 af 30/12/2024",
+    "ÆndrerI": "",
+    "Tiltræder": "",
+    "EliUrl": "https://retsinformation.dk/eli/lta/2026/242"
+  },
+  "fetched": {
+    "fetched_at_utc": "2026-03-17T11:36:54.776555+00:00",
+    "source_url": "https://retsinformation.dk/eli/lta/2026/242",
+    "original_source_url": "https://retsinformation.dk/eli/lta/2026/242",
+    "candidate_base_urls": [
+      "https://retsinformation.dk/eli/lta/2026/242"
+    ],
+    "pdf_url": "https://retsinformation.dk/eli/lta/2026/242/pdf",
+    "rdfa_url": "https://retsinformation.dk/eli/lta/2026/242.rdfa",
+    "source_domain": "retsinformation.dk",
+    "source_path": "/eli/lta/2026/242",
+    "page_title": "Retsinformation",
+    "html": {
+      "status_code": 200,
+      "content_type": "text/html; charset=utf-8",
+      "elapsed_ms": 356,
+      "bytes": 5246,
+      "sha1": "0971ae3e77cdb17cda1e78d5184956288ead838e",
+      "file": "source.html"
+    },
+    "pdf": {
+      "available": true,
+      "status_code": 200,
+      "content_type": "application/pdf",
+      "elapsed_ms": 354,
+      "bytes": 255652,
+      "sha1": "5d8682a61e33969ef21453105d644570fde266c4",
+      "file": "source.pdf"
+    },
+    "rdfa": {
+      "status_code": 200,
+      "content_type": "application/json; charset=utf-8",
+      "file": "source.rdfa"
+    },
+    "full_text": {
+      "file": "full_text_da.txt",
+      "chars": 60986,
+      "source": "pdf"
+    }
+  },
+  "language": "da",
+  "source_type": "law"
+}
